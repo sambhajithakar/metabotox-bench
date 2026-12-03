@@ -275,7 +275,9 @@ Zenodo v5 (10.5281/zenodo.24791250, 3 December 2026, 81 files) carries Runs 1–
 not in any deposit.** Add a `run7/` folder with the following; paths are relative to
 `/mnt/project-files/adme/`.
 
-**run7/ — re-measurement on the expanded set (19 files).**
+**run7/ — re-measurement on the expanded set (25 files).** This is exactly the file set now
+in the repository at `github.com/sambhajithakar/metabotox-bench`, so the deposit can be taken
+from there rather than reassembled.
 
     run7_summary.md                       run7_analysis.py
     run7_analysis.txt                     run7_build_structures.py
@@ -286,13 +288,16 @@ not in any deposit.** Add a `run7/` folder with the following; paths are relativ
     run7_arm4_raw_results.json            run7_arm5_metabolex.py
     run7_arm5_retry.py                    run7_arm5_raw_a.json
     run7_arm5_raw_a_firstpass.json        run7_arm1_pinned.log
-    run7_arm2_d2_pinned.log
+    run7_arm2_d2_pinned.log                run7_arm3_pinned.log
+    run7_arm5_a.log                       run7_arm5_retry.log
+    run7_arm1_sygma_rdkit2026093.csv      run7_arm2_gloryx_rules_d2_rdkit2026093.csv
+    run7_arm3_biotransformer_s2_rdkit2026093.csv
 
-Also deposit the three `*_rdkit2026093.csv` files. They are the evidence for §2 and the only
-record that the RDKit sensitivity was found and pinned rather than papered over; a reader who
-cannot see both versions has to take §2 on trust. `run7_arm5_raw_a_firstpass.json` plays the
-same role for §7 — without it there is no evidence that the eight recovered rows were ever
-lost.
+Three of those files are not routine and must not be dropped as noise. The three
+`*_rdkit2026093.csv` files are the evidence for §2, and the only record that the RDKit
+sensitivity was found and pinned rather than papered over; a reader who cannot see both
+toolkit versions has to take §2 on trust. `run7_arm5_raw_a_firstpass.json` plays the same role
+for §7 — without it there is no evidence that the eight recovered rows were ever lost.
 
 Also deposit the December expansion folder, which Run 7's denominator depends on:
 
