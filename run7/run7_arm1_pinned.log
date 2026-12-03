@@ -1,0 +1,18 @@
+/tmp/claude-0/-home-user/462ff14c-d3ed-5ebe-a066-6cb995460dff/scratchpad/rdenv_pin/lib/python3.12/site-packages/sygma/ruleset.py:12: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+
+Rows in table:        36
+Evaluated:            36
+Parent-driven rows (recall not applicable): 4 -> Terfenadine, Bosentan, Tolcapone, Perhexiline
+Recall denominator:   32
+
+  sygma:
+    recall (full InChIKey):     12/32 = 37.5%
+    recall (skeleton, no stereo): 14/32 = 43.8%
+    mean bag size:              130
+    errors / not implemented:   1
+    MISSED (unattributable by construction): Valproic acid, Cyclophosphamide, Terbinafine, Felbamate, Halothane, Methanol, Methoxyflurane, Leflunomide, Benzene, Benzene, Benzene, Trichloroethylene, n-Hexane, Vinyl chloride, Dichloromethane, Ethanol, Pulegone (pennyroyal oil)
+
+Missed species are the ceiling. Report them in Table 1 and state in every
+attribution table whether they are included or excluded.
+

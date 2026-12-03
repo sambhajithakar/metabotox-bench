@@ -1,0 +1,393 @@
+==============================================================================
+RUN 7 — all arms on the expanded gold set
+==============================================================================
+
+Structure table rows                : 36
+Parent-driven control rows          : 4  (Terfenadine, Bosentan, Tolcapone, Perhexiline)
+Transformation rows                 : 32
+  excluded from measured denominator: 2
+    - Dichloromethane -> carbon monoxide  [product is a diatomic gas; no reaction rule can emit it]
+    - Inorganic arsenic (arsenite) -> monomethylarsonous acid (MMA(III))  [arsenic methylation; absent from all organic rule vocabularies]
+MEASURED DENOMINATOR                : 30   (n18 cohort 18 + new 12)
+
+Arms loaded: 5
+  - SyGMa default (2 phase-1, 1 phase-2)
+  - GLORYx rule set, exhaustive depth 2 (UPPER BOUND)
+  - BioTransformer 3.0, 2 steps (hits sound, MISSES NOT SOUND)
+  - GLORYx as deployed (public NERDD server)
+  - MetabolEx, level 2 (live service)
+
+==============================================================================
+REPRODUCTION CHECKS — the n=18 subset must reproduce the published numbers
+==============================================================================
+  Run 1  SyGMa, n=18                 got 7/18   published 7/18   MATCH
+  Run 2  GLORYx rules d2, n=18       got 13/18   published 13/18   MATCH
+  Run 4  GLORYx deployed, n=17       got 6/17   published 6/17   MATCH
+      server refused: Methanol — [["incomplete_prediction_error", "The model couldn't process the molec
+  Run 5  MetabolEx L2, n=14          got 4/14   published 4/14   MATCH
+      not evaluable: Methanol — empty_graph_after_retries
+      not evaluable: Benzene — empty_graph_after_retries
+      not evaluable: Benzene — empty_graph_after_retries
+      not evaluable: Benzene — empty_graph_after_retries
+
+  All reproduction checks that could be run MATCHED.
+
+==============================================================================
+COVERAGE — full InChIKey
+==============================================================================
+
+  SyGMa default (2 phase-1, 1 phase-2)
+    n=18 cohort                      7/18 = 38.9%   mean bag    82.4
+    new rows                         5/12 = 41.7%   mean bag   212.2
+    COMBINED (measured)             12/30 = 40.0%   mean bag   134.3
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOUND)
+    n=18 cohort                     13/18 = 72.2%   mean bag   169.9
+    new rows                         7/12 = 58.3%   mean bag   287.1
+    COMBINED (measured)             20/30 = 66.7%   mean bag   216.8
+
+  BioTransformer 3.0, 2 steps (hits sound, MISSES NOT SOUND)
+    n=18 cohort                      5/17 = 29.4%   mean bag    29.2   [1 excluded, not scored as misses]
+    new rows                         5/11 = 45.5%   mean bag    46.5   [1 excluded, not scored as misses]
+    COMBINED (measured)             10/28 = 35.7%   mean bag    36.0   [2 excluded, not scored as misses]
+
+  GLORYx as deployed (public NERDD server)
+    n=18 cohort                      6/17 = 35.3%   mean bag    14.1   [1 excluded, not scored as misses]
+    new rows                         5/12 = 41.7%   mean bag    17.7
+    COMBINED (measured)             11/29 = 37.9%   mean bag    15.6   [1 excluded, not scored as misses]
+
+  MetabolEx, level 2 (live service)
+    n=18 cohort                      4/14 = 28.6%   mean bag    10.4   [4 excluded, not scored as misses]
+    new rows                         7/12 = 58.3%   mean bag    12.6
+    COMBINED (measured)             11/26 = 42.3%   mean bag    11.4   [4 excluded, not scored as misses]
+
+==============================================================================
+COVERAGE — skeleton InChIKey (stereochemistry ignored)
+==============================================================================
+
+  SyGMa default (2 phase-1, 1 phase-2)
+    n=18 cohort                      7/18 = 38.9%   mean bag    82.4
+    new rows                         7/12 = 58.3%   mean bag   212.2
+    COMBINED (measured)             14/30 = 46.7%   mean bag   134.3
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOUND)
+    n=18 cohort                     13/18 = 72.2%   mean bag   169.9
+    new rows                        10/12 = 83.3%   mean bag   287.1
+    COMBINED (measured)             23/30 = 76.7%   mean bag   216.8
+
+  BioTransformer 3.0, 2 steps (hits sound, MISSES NOT SOUND)
+    n=18 cohort                      5/17 = 29.4%   mean bag    29.2   [1 excluded, not scored as misses]
+    new rows                         7/11 = 63.6%   mean bag    46.5   [1 excluded, not scored as misses]
+    COMBINED (measured)             12/28 = 42.9%   mean bag    36.0   [2 excluded, not scored as misses]
+
+  GLORYx as deployed (public NERDD server)
+    n=18 cohort                      6/17 = 35.3%   mean bag    14.1   [1 excluded, not scored as misses]
+    new rows                         8/12 = 66.7%   mean bag    17.7
+    COMBINED (measured)             14/29 = 48.3%   mean bag    15.6   [1 excluded, not scored as misses]
+
+  MetabolEx, level 2 (live service)
+    n=18 cohort                      4/14 = 28.6%   mean bag    10.4   [4 excluded, not scored as misses]
+    new rows                         8/12 = 66.7%   mean bag    12.6
+    COMBINED (measured)             12/26 = 46.2%   mean bag    11.4   [4 excluded, not scored as misses]
+
+==============================================================================
+THE TWO-PARENT / ONE-SPECIES PAIR — 2,5-hexanedione from n-hexane and 2-hexanone
+==============================================================================
+  SyGMa default (2 phase-1, 1 phase-2)                 n-Hexane=MISS  2-Hexanone=hit
+  GLORYx rule set, exhaustive depth 2 (UPPER BOUND)    n-Hexane=MISS  2-Hexanone=hit
+  BioTransformer 3.0, 2 steps (hits sound, MISSES NOT  n-Hexane=MISS  2-Hexanone=hit
+  GLORYx as deployed (public NERDD server)             n-Hexane=MISS  2-Hexanone=MISS
+  MetabolEx, level 2 (live service)                    n-Hexane=MISS  2-Hexanone=hit
+
+  Read this carefully. Where one parent hits and the other misses, the species
+  IS expressible by that arm — the hit proves it — and the miss is therefore a
+  statement about reach from that scaffold within the budget, NOT about the
+  vocabulary. That distinction is what this pair was added to make, and it is
+  the only place in the benchmark where the two can be separated directly.
+
+==============================================================================
+PAIRWISE DISCORDANCE on the measured denominator (full InChIKey)
+==============================================================================
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs GLORYx rule set, exhaustive depth 2 (UPPER BOU
+    common evaluable n = 30;  first-only 0, second-only 8;  exact p = 0.0078 STRICTLY NESTED
+      second only: Valproic acid -> 4-ene-valproic acid
+      second only: Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      second only: Halothane -> trifluoroacetyl chloride
+      second only: Methanol -> formic acid (via formaldehyde)
+      second only: Benzene -> hydroquinone
+      second only: Benzene -> 1,4-benzoquinone
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Ethanol -> acetaldehyde
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs BioTransformer 3.0, 2 steps (hits sound, MISSE
+    common evaluable n = 28;  first-only 6, second-only 4;  exact p = 0.7539
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> glycolic acid
+      first only : Ethylene glycol -> oxalic acid
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      second only: Valproic acid -> 4-ene-valproic acid
+      second only: Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      second only: Benzene -> benzene oxide
+      second only: Ethanol -> acetaldehyde
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs GLORYx as deployed (public NERDD server)
+    common evaluable n = 29;  first-only 6, second-only 5;  exact p = 1.0000
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> oxalic acid
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      first only : 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+      second only: Valproic acid -> 4-ene-valproic acid
+      second only: Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      second only: Halothane -> trifluoroacetyl chloride
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Ethanol -> acetaldehyde
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 26;  first-only 5, second-only 4;  exact p = 1.0000
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      first only : Codeine -> morphine
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Ethanol -> acetaldehyde
+      second only: Flucloxacillin -> 5'-hydroxymethylflucloxacillin
+      second only: Tramadol -> O-desmethyltramadol (M1)
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOU
+  vs BioTransformer 3.0, 2 steps (hits sound, MISSE
+    common evaluable n = 28;  first-only 10, second-only 1;  exact p = 0.0117
+      first only : Halothane -> trifluoroacetyl chloride
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> glycolic acid
+      first only : Ethylene glycol -> oxalic acid
+      first only : Benzene -> hydroquinone
+      first only : Benzene -> 1,4-benzoquinone
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      first only : Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Benzene -> benzene oxide
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOU
+  vs GLORYx as deployed (public NERDD server)
+    common evaluable n = 29;  first-only 8, second-only 0;  exact p = 0.0078 STRICTLY NESTED
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> oxalic acid
+      first only : Benzene -> hydroquinone
+      first only : Benzene -> 1,4-benzoquinone
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      first only : 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOU
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 26;  first-only 8, second-only 2;  exact p = 0.1094
+      first only : Valproic acid -> 4-ene-valproic acid
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      first only : Halothane -> trifluoroacetyl chloride
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      first only : Codeine -> morphine
+      second only: Flucloxacillin -> 5'-hydroxymethylflucloxacillin
+      second only: Tramadol -> O-desmethyltramadol (M1)
+
+  BioTransformer 3.0, 2 steps (hits sound, MISSE
+  vs GLORYx as deployed (public NERDD server)
+    common evaluable n = 28;  first-only 2, second-only 3;  exact p = 1.0000
+      first only : Benzene -> benzene oxide
+      first only : 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+      second only: Halothane -> trifluoroacetyl chloride
+      second only: Ethylene glycol -> glycolic acid
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+
+  BioTransformer 3.0, 2 steps (hits sound, MISSE
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 25;  first-only 5, second-only 7;  exact p = 0.7744
+      first only : Valproic acid -> 4-ene-valproic acid
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      first only : Codeine -> morphine
+      second only: Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      second only: Ethylene glycol -> glycolic acid
+      second only: Ethylene glycol -> oxalic acid
+      second only: Diethylene glycol -> diglycolic acid (DGA)
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Flucloxacillin -> 5'-hydroxymethylflucloxacillin
+      second only: Tramadol -> O-desmethyltramadol (M1)
+
+  GLORYx as deployed (public NERDD server)
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 26;  first-only 6, second-only 6;  exact p = 1.0000
+      first only : Valproic acid -> 4-ene-valproic acid
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      first only : Halothane -> trifluoroacetyl chloride
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      first only : Codeine -> morphine
+      second only: Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      second only: Ethylene glycol -> oxalic acid
+      second only: Diethylene glycol -> diglycolic acid (DGA)
+      second only: 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+      second only: Flucloxacillin -> 5'-hydroxymethylflucloxacillin
+      second only: Tramadol -> O-desmethyltramadol (M1)
+
+==============================================================================
+PAIRWISE DISCORDANCE on the measured denominator (skeleton InChIKey)
+==============================================================================
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs GLORYx rule set, exhaustive depth 2 (UPPER BOU
+    common evaluable n = 30;  first-only 0, second-only 9;  exact p = 0.0039 STRICTLY NESTED
+      second only: Valproic acid -> 4-ene-valproic acid
+      second only: Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      second only: Halothane -> trifluoroacetyl chloride
+      second only: Methanol -> formic acid (via formaldehyde)
+      second only: Benzene -> hydroquinone
+      second only: Benzene -> 1,4-benzoquinone
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Ethanol -> acetaldehyde
+      second only: Pulegone (pennyroyal oil) -> menthofuran
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs BioTransformer 3.0, 2 steps (hits sound, MISSE
+    common evaluable n = 28;  first-only 6, second-only 4;  exact p = 0.7539
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> glycolic acid
+      first only : Ethylene glycol -> oxalic acid
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      second only: Valproic acid -> 4-ene-valproic acid
+      second only: Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      second only: Benzene -> benzene oxide
+      second only: Ethanol -> acetaldehyde
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs GLORYx as deployed (public NERDD server)
+    common evaluable n = 29;  first-only 6, second-only 6;  exact p = 1.0000
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> oxalic acid
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      first only : 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+      second only: Valproic acid -> 4-ene-valproic acid
+      second only: Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      second only: Halothane -> trifluoroacetyl chloride
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Ethanol -> acetaldehyde
+      second only: Pulegone (pennyroyal oil) -> menthofuran
+
+  SyGMa default (2 phase-1, 1 phase-2)
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 26;  first-only 4, second-only 2;  exact p = 0.6875
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Ethanol -> acetaldehyde
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOU
+  vs BioTransformer 3.0, 2 steps (hits sound, MISSE
+    common evaluable n = 28;  first-only 11, second-only 1;  exact p = 0.0063
+      first only : Halothane -> trifluoroacetyl chloride
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> glycolic acid
+      first only : Ethylene glycol -> oxalic acid
+      first only : Benzene -> hydroquinone
+      first only : Benzene -> 1,4-benzoquinone
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      first only : Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      first only : Pulegone (pennyroyal oil) -> menthofuran
+      second only: Benzene -> benzene oxide
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOU
+  vs GLORYx as deployed (public NERDD server)
+    common evaluable n = 29;  first-only 8, second-only 0;  exact p = 0.0078 STRICTLY NESTED
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      first only : Ethylene glycol -> oxalic acid
+      first only : Benzene -> hydroquinone
+      first only : Benzene -> 1,4-benzoquinone
+      first only : Diethylene glycol -> diglycolic acid (DGA)
+      first only : 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOU
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 26;  first-only 8, second-only 0;  exact p = 0.0078 STRICTLY NESTED
+      first only : Valproic acid -> 4-ene-valproic acid
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      first only : Halothane -> trifluoroacetyl chloride
+      first only : Isoniazid -> hydrazine
+      first only : Isoniazid -> acetylhydrazine
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      first only : Pulegone (pennyroyal oil) -> menthofuran
+
+  BioTransformer 3.0, 2 steps (hits sound, MISSE
+  vs GLORYx as deployed (public NERDD server)
+    common evaluable n = 28;  first-only 2, second-only 4;  exact p = 0.6875
+      first only : Benzene -> benzene oxide
+      first only : 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+      second only: Halothane -> trifluoroacetyl chloride
+      second only: Ethylene glycol -> glycolic acid
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+      second only: Pulegone (pennyroyal oil) -> menthofuran
+
+  BioTransformer 3.0, 2 steps (hits sound, MISSE
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 25;  first-only 4, second-only 5;  exact p = 1.0000
+      first only : Valproic acid -> 4-ene-valproic acid
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      second only: Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      second only: Ethylene glycol -> glycolic acid
+      second only: Ethylene glycol -> oxalic acid
+      second only: Diethylene glycol -> diglycolic acid (DGA)
+      second only: Vinyl chloride -> chloroethylene oxide (2-chlorooxirane)
+
+  GLORYx as deployed (public NERDD server)
+  vs MetabolEx, level 2 (live service)
+    common evaluable n = 26;  first-only 6, second-only 4;  exact p = 0.7539
+      first only : Valproic acid -> 4-ene-valproic acid
+      first only : Ifosfamide -> chloroacetaldehyde
+      first only : Terbinafine -> TBF-A (E-6,6-dimethylhept-2-en-4-ynal)
+      first only : Halothane -> trifluoroacetyl chloride
+      first only : Parathion -> paraoxon (diethyl 4-nitrophenyl phosphat
+      first only : Pulegone (pennyroyal oil) -> menthofuran
+      second only: Capecitabine -> 5-fluorouracil (via 5'-DFUR)
+      second only: Ethylene glycol -> oxalic acid
+      second only: Diethylene glycol -> diglycolic acid (DGA)
+      second only: 2-Hexanone (methyl n-butyl ketone) -> 2,5-hexanedione
+
+==============================================================================
+WHERE THE MATCHING RULE CHANGES THE VERDICT
+==============================================================================
+
+  GLORYx rule set, exhaustive depth 2 (UPPER BOU
+  vs MetabolEx, level 2 (live service)
+    full key : 8 vs 2 on n=26, p = 0.1094
+    skeleton : 8 vs 0 on n=26, p = 0.0078, STRICTLY NESTED
+    -> this pair's verdict DEPENDS ON THE MATCHING RULE and must be
+       reported that way, with both readings given.
+
+wrote /mnt/attach/project-files/adme/run7/run7_results.csv

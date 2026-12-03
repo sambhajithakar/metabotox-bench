@@ -1,0 +1,28 @@
+L2 [ 9] Capecitabine                       uid=998 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [10] Methanol                           uid=999 nodes=0 att=6 class=answered_empty_network err=empty_graph_after_retries
+L2 [11] Ethylene glycol                    uid=1000 nodes=7 att=2 class=answered_with_network err=-
+L2 [12] Ethylene glycol                    uid=1001 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [13] Methoxyflurane                     uid=1002 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [14] Leflunomide                        uid=1003 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [15] Benzene                            uid=1004 nodes=0 att=6 class=answered_empty_network err=empty_graph_after_retries
+L2 [16] Benzene                            uid=1005 nodes=0 att=6 class=answered_empty_network err=empty_graph_after_retries
+L2 [17] Benzene                            uid=1006 nodes=0 att=6 class=answered_empty_network err=empty_graph_after_retries
+L2 [18] Terfenadine                        uid=1007 nodes=16 att=1 class=answered_with_network err=-
+L2 [19] Bosentan                           uid=1008 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [20] Tolcapone                          uid=1009 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [21] Perhexiline                        uid=1010 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [22] Trichloroethylene                  uid=1011 nodes=3 att=3 class=answered_with_network err=-
+L2 [23] Diethylene glycol                  uid=1012 nodes=0 att=6 class=no_frame_received err=empty_graph_after_retries
+L2 [24] Parathion                          uid=1013 nodes=3 att=1 class=answered_with_network err=-
+L2 [25] n-Hexane                           uid=1014 nodes=13 att=4 class=answered_with_network err=-
+L2 [26] 2-Hexanone (methyl n-butyl ketone) uid=1015 nodes=11 att=4 class=answered_with_network err=-
+L2 [27] Vinyl chloride                     uid=1016 nodes=3 att=1 class=answered_with_network err=-
+L2 [28] 4-Aminobiphenyl                    uid=1017 nodes=17 att=2 class=answered_with_network err=-
+L2 [29] Dichloromethane                    uid=1018 nodes=2 att=1 class=answered_with_network err=-
+L2 [30] Ethanol                            uid=1019 nodes=5 att=2 class=answered_with_network err=-
+L2 [31] Inorganic arsenic (arsenite)       uid=1020 nodes=0 att=6 class=answered_empty_network err=empty_graph_after_retries
+L2 [32] Pulegone (pennyroyal oil)          uid=1021 nodes=17 att=2 class=answered_with_network err=-
+L2 [33] Flucloxacillin                     uid=1022 nodes=9 att=2 class=answered_with_network err=-
+L2 [34] Codeine                            uid=1023 nodes=24 att=2 class=answered_with_network err=-
+L2 [35] Tramadol                           uid=1024 nodes=32 att=1 class=answered_with_network err=-
+DONE a

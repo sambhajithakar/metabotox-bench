@@ -1,0 +1,2504 @@
+{
+ "0|2": {
+  "idx": 0,
+  "drug": "Acetaminophen",
+  "species": "NAPQI (N-acetyl-p-benzoquinone imine)",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CC(=O)Nc1ccc(O)cc1",
+  "userid": "986",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 28,
+  "nodes": [
+   {
+    "id": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)cc1",
+    "label": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+    "toxicityValue": 5,
+    "toxicityName": "\"Hydroquinone [HepatoTox];Catechol Derivative [HepatoTox];benzene-1,2-diol [LatentReactivity]\""
+   },
+   {
+    "id": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)c(O)c1",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(O)cc1",
+    "label": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Hydroquinone [HepatoTox]"
+   },
+   {
+    "id": "CCYHKRWGLAJQTB-UHFFFAOYSA-N",
+    "smiles": "CC(=O)N(O)c1ccc(O)cc1",
+    "label": "CCYHKRWGLAJQTB-UHFFFAOYSA-N",
+    "toxicityValue": 5,
+    "toxicityName": "\"Catechol Derivative [HepatoTox];hydroxylamide aliphatic [LatentReactivity];benzene-1,2-diol [LatentReactivity]\""
+   },
+   {
+    "id": "LMFGGAOMLJLKJJ-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)cc1O",
+    "label": "LMFGGAOMLJLKJJ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "hydroxylamide aliphatic [LatentReactivity]"
+   },
+   {
+    "id": "URNSECGXFRDEDC-UHFFFAOYSA-N",
+    "smiles": "CC(=O)N=C1C=CC(=O)C=C1",
+    "label": "URNSECGXFRDEDC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Hydroquinone [HepatoTox]"
+   },
+   {
+    "id": "IGTYILLPRJOVFY-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(OS(=O)(=O)O)cc1",
+    "label": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IPROLSVTVHAQLE-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(OC2OC(C(O)C(O)C2O)C(=O)O)cc1",
+    "label": "RZVAJINKPMORJF-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "HQSBKFBRKYNLCZ-UHFFFAOYSA-N",
+    "smiles": "COc1ccc(NC(=O)C)cc1O",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "ZFIQGRISGKSVAG-UHFFFAOYSA-N",
+    "smiles": "CNc1ccc(O)cc1",
+    "label": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Hydroquinone [HepatoTox]"
+   },
+   {
+    "id": "GFURKNGBWGIJNW-UHFFFAOYSA-N",
+    "smiles": "CC(=O)N(O)c1ccc(O)c(O)c1",
+    "label": "CCYHKRWGLAJQTB-UHFFFAOYSA-N",
+    "toxicityValue": 5,
+    "toxicityName": "\"Catechol Derivative [HepatoTox];hydroxylamide aliphatic [LatentReactivity];benzene-1,2-diol [LatentReactivity]\""
+   },
+   {
+    "id": "KDHUXRBROABJBC-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(O)c(O)c1",
+    "label": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+    "toxicityValue": 6,
+    "toxicityName": "\"Hydroquinone [HepatoTox];Catechol Derivative [HepatoTox];Aniline [GenoTox];benzene-1,2-diol [LatentReactivity]\""
+   },
+   {
+    "id": "TVLUGOLKPYCLGT-UHFFFAOYSA-N",
+    "smiles": "CC(=O)N(O)c1ccc(O)cc1O",
+    "label": "LMFGGAOMLJLKJJ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "hydroxylamide aliphatic [LatentReactivity]"
+   },
+   {
+    "id": "KCHNCPCOYSIBKU-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)cc1OS(=O)(=O)O",
+    "label": "LMFGGAOMLJLKJJ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Hydroquinone [HepatoTox]"
+   },
+   {
+    "id": "XBRLHIDDBDXJIL-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)cc1OC2OC(C(O)C(O)C2O)C(=O)O",
+    "label": "LMFGGAOMLJLKJJ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Hydroquinone [HepatoTox]"
+   },
+   {
+    "id": "UAIZQQLBLXLQED-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(OC2OC(C(O)C(O)C2O)C(=O)O)cc1O",
+    "label": "LMFGGAOMLJLKJJ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "BBEGGLXOOYJYCF-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)c(OC2OC(C(O)C(O)C2O)C(=O)O)c1",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Hydroquinone [HepatoTox];2-methoxyphenol(thio) [LatentReactivity]\""
+   },
+   {
+    "id": "OODYLRSSRNPQJX-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(OC2OC(C(O)C(O)C2O)C(=O)O)c(O)c1",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "HRDFJWOCMKXUDN-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(OS(=O)(=O)O)c(O)c1",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "NDPMYWVQKBUNEL-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)c(OS(=O)(=O)O)c1",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Hydroquinone [HepatoTox]"
+   },
+   {
+    "id": "HRLQZTOIKWEZBN-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(OS(=O)(=O)O)cc1O",
+    "label": "LMFGGAOMLJLKJJ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "CDUILLVEPKKTBJ-UHFFFAOYSA-N",
+    "smiles": "CC(=O)N(O)c1ccc(OS(=O)(=O)O)cc1",
+    "label": "CCYHKRWGLAJQTB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "hydroxylamide aliphatic [LatentReactivity]"
+   },
+   {
+    "id": "KIZWIAQUWRXFNC-UHFFFAOYSA-N",
+    "smiles": "COc1cc(NC(=O)C)ccc1O",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Hydroquinone [HepatoTox];2-methoxyphenol(thio) [LatentReactivity]\""
+   },
+   {
+    "id": "ZURSEPSYQSVJFZ-UHFFFAOYSA-N",
+    "smiles": "CC(=O)NC1=CC(=O)C(=O)C=C1",
+    "label": "IPFBMHOMTSBTSU-UHFFFAOYSA-N",
+    "toxicityValue": 5,
+    "toxicityName": "\"Ortho-Quinone [HepatoTox];dione derivatives [CovalentBinder];Michael Acceptor [CovalentBinder]\";Ortho-Quinone/Electrophile/ROS [BioactivationRisk]"
+   },
+   {
+    "id": "WELKBINNNXKQQS-UHFFFAOYSA-N",
+    "smiles": "N=C1C=CC(=O)C=C1",
+    "label": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+    "toxicityValue": 7,
+    "toxicityName": "\"Quinone Derivative [HepatoTox];Para-Quinone [HepatoTox];imines derivatives [CovalentBinder];ketones derivatives [CovalentBinder];Michael Acceptor [CovalentBinder]\";Para-Quinone/Toxicity triad [BioactivationRisk]"
+   },
+   {
+    "id": "DJEGXIBXYHERSU-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(OS(=O)(=O)O)cc1",
+    "label": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox]"
+   },
+   {
+    "id": "ZARKEMJKQOXOSQ-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(OC2OC(C(O)C(O)C2O)C(=O)O)cc1",
+    "label": "PLIKAWJENQZMHA-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox]"
+   },
+   {
+    "id": "VFNAXGMNFCUWCI-UHFFFAOYSA-N",
+    "smiles": "CC(=O)Nc1ccc(O)c(SCC(NC(=O)CCC(N)C(=O)O)C(=O)NCC(=O)O)c1",
+    "label": "URNSECGXFRDEDC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Hydroquinone [HepatoTox]"
+   }
+  ],
+  "attempts": 3,
+  "frame_class": "answered_with_network"
+ },
+ "1|2": {
+  "idx": 1,
+  "drug": "Valproic acid",
+  "species": "4-ene-valproic acid",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CCCC(CCC)C(=O)O",
+  "userid": "987",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 12,
+  "nodes": [
+   {
+    "id": "NIJJYAXOARWZEE-UHFFFAOYSA-N",
+    "smiles": "CCCC(CCC)C(=O)O",
+    "label": "NIJJYAXOARWZEE-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Acyl migration/Protein binding [BioactivationRisk]"
+   },
+   {
+    "id": "XXKSYIHWRBBHIC-UHFFFAOYSA-N",
+    "smiles": "CCCC(CCC)C(=O)OC1OC(C(O)C(O)C1O)C(=O)O",
+    "label": "XXKSYIHWRBBHIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ZIWBCJXKYKOLJK-UHFFFAOYSA-N",
+    "smiles": "CCCC(CCCO)C(=O)O",
+    "label": "ZIWBCJXKYKOLJK-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder];Aldehyde/Schiff base formation [BioactivationRisk]"
+   },
+   {
+    "id": "LLPFTSMZBSRZDV-UHFFFAOYSA-N",
+    "smiles": "CCCC(C(O)CC)C(=O)O",
+    "label": "LLPFTSMZBSRZDV-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "OASKNPCLIHUTTL-UHFFFAOYSA-N",
+    "smiles": "CCCC(CC(C)O)C(=O)O",
+    "label": "OASKNPCLIHUTTL-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "JSSAFFBPWSICEY-UHFFFAOYSA-N",
+    "smiles": "CCCC(CCC=O)C(=O)O",
+    "label": "JSSAFFBPWSICEY-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "AEMOLEFTQBMNLQ-UHFFFAOYSA-N",
+    "smiles": "OC1OC(C(O)C(O)C1O)C(=O)O",
+    "label": "XXKSYIHWRBBHIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IFNXFIJXYVEYLF-UHFFFAOYSA-N",
+    "smiles": "CCCC(CCC(=O)O)C(=O)O",
+    "label": "ZIWBCJXKYKOLJK-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "PPYHXKUZTSZTQU-UHFFFAOYSA-N",
+    "smiles": "CCCC(C(=O)O)C(=O)CC",
+    "label": "LLPFTSMZBSRZDV-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "HJRMYVTYHORJKC-UHFFFAOYSA-N",
+    "smiles": "CCCC(CC(=O)C)C(=O)O",
+    "label": "OASKNPCLIHUTTL-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "JMUURXXIQHUVRP-UHFFFAOYSA-N",
+    "smiles": "CC(O)CC(CC(C)O)C(=O)O",
+    "label": "OASKNPCLIHUTTL-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IARUPUICWUHDBG-UHFFFAOYSA-N",
+    "smiles": "CCCC(CC(C)O)C(=O)OC1OC(C(O)C(O)C1O)C(=O)O",
+    "label": "OASKNPCLIHUTTL-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Acyl migration/Protein binding [BioactivationRisk]"
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "2|2": {
+  "idx": 2,
+  "drug": "Ifosfamide",
+  "species": "chloroacetaldehyde",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "O=P1(NCCCl)OCCCN1CCCl",
+  "userid": "988",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 13,
+  "nodes": [
+   {
+    "id": "HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "smiles": "ClCCNP1(=O)OCCCN1CCCl",
+    "label": "HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "IPTJZZUYNOWWHM-UHFFFAOYSA-N",
+    "smiles": "ClCCNP(=O)(NCCCl)OCCC=O",
+    "label": "IPTJZZUYNOWWHM-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "WDVRCLXTWVTMTC-UHFFFAOYSA-N",
+    "smiles": "OP(=O)(NCCCl)N(CCCl)CCC=O",
+    "label": "WDVRCLXTWVTMTC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "DZKGMGPLDJOVCX-UHFFFAOYSA-N",
+    "smiles": "ClCCNP1(=O)NCCCO1",
+    "label": "DZKGMGPLDJOVCX-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "JHUJMHKRHQPBRG-UHFFFAOYSA-N",
+    "smiles": "OC1CCOP(=O)(NCCCl)N1CCCl",
+    "label": "HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "ROGLJLJCDSTWBN-UHFFFAOYSA-N",
+    "smiles": "NP1(=O)OCCCN1CCCl",
+    "label": "HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "WLVIIXVIDPQJGM-UHFFFAOYSA-N",
+    "smiles": "OC1CCN(CCCl)P(=O)(NCCCl)O1",
+    "label": "HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "WGXWURHWZYYJCG-UHFFFAOYSA-N",
+    "smiles": "OC(Cl)CNP1(=O)OCCCN1CCCl",
+    "label": "HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "GVUHNJURRCZJJN-UHFFFAOYSA-N",
+    "smiles": "OC(Cl)CN1CCCOP1(=O)NCCCl",
+    "label": "HOMGKSMUEGBAAB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "JOAQXFLTMDRBOD-UHFFFAOYSA-N",
+    "smiles": "OCCCOP(=O)(NCCCl)NCCCl",
+    "label": "IPTJZZUYNOWWHM-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "DNDBVHDNSYHKLI-UHFFFAOYSA-N",
+    "smiles": "OC(=O)CCOP(=O)(NCCCl)NCCCl",
+    "label": "IPTJZZUYNOWWHM-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "BKCJZNIZRWYHBN-UHFFFAOYSA-N",
+    "smiles": "OP(=O)(NCCCl)NCCCl",
+    "label": "IPTJZZUYNOWWHM-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "MIXHOBKUJPATMK-UHFFFAOYSA-N",
+    "smiles": "NP1(=O)NCCCO1",
+    "label": "DZKGMGPLDJOVCX-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "3|2": {
+  "idx": 3,
+  "drug": "Cyclophosphamide",
+  "species": "acrolein",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "O=P1(N(CCCl)CCCl)NCCCO1",
+  "userid": "989",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 10,
+  "nodes": [
+   {
+    "id": "CMSMOCZEIVJLDB-UHFFFAOYSA-N",
+    "smiles": "ClCCN(CCCl)P1(=O)NCCCO1",
+    "label": "CMSMOCZEIVJLDB-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Nitrogen Mustard [GenoTox];aldehydes derivatives [CovalentBinder]\""
+   },
+   {
+    "id": "QMGUSPDJTPDFSF-UHFFFAOYSA-N",
+    "smiles": "NP(=O)(OCCC=O)N(CCCl)CCCl",
+    "label": "QMGUSPDJTPDFSF-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "BZGFIGVSVQRQBJ-UHFFFAOYSA-N",
+    "smiles": "NP(=O)(OCCCO)N(CCCl)CCCl",
+    "label": "BZGFIGVSVQRQBJ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "DZKGMGPLDJOVCX-UHFFFAOYSA-N",
+    "smiles": "ClCCNP1(=O)NCCCO1",
+    "label": "DZKGMGPLDJOVCX-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "RANONBLIHMVXAJ-UHFFFAOYSA-N",
+    "smiles": "OC1CCOP(=O)(N1)N(CCCl)CCCl",
+    "label": "CMSMOCZEIVJLDB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "UGMDPBNSJSQQHP-UHFFFAOYSA-N",
+    "smiles": "OC1CCNP(=O)(O1)N(CCCl)CCCl",
+    "label": "CMSMOCZEIVJLDB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "NUJCXOXDSAKCQK-UHFFFAOYSA-N",
+    "smiles": "OC(Cl)CN(CCCl)P1(=O)NCCCO1",
+    "label": "CMSMOCZEIVJLDB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "RJXQSIKBGKVNRT-UHFFFAOYSA-N",
+    "smiles": "NP(=O)(O)N(CCCl)CCCl",
+    "label": "QMGUSPDJTPDFSF-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   },
+   {
+    "id": "MIXHOBKUJPATMK-UHFFFAOYSA-N",
+    "smiles": "NP1(=O)NCCCO1",
+    "label": "DZKGMGPLDJOVCX-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QLAKAJLYYGOZQL-UHFFFAOYSA-N",
+    "smiles": "NP(=O)(OCCC(=O)O)N(CCCl)CCCl",
+    "label": "QMGUSPDJTPDFSF-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Nitrogen Mustard [GenoTox]"
+   }
+  ],
+  "attempts": 2,
+  "frame_class": "answered_with_network"
+ },
+ "4|2": {
+  "idx": 4,
+  "drug": "Terbinafine",
+  "species": "TBF-A (E-6,6-dimethylhept-2-en-4-ynal)",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CN(C/C=C/C#CC(C)(C)C)Cc1cccc2ccccc12",
+  "userid": "990",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 24,
+  "nodes": [
+   {
+    "id": "DOMXUEMWDBAQBQ-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C)Cc1cccc2ccccc12",
+    "label": "DOMXUEMWDBAQBQ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Iminium ion/Electrophilic alkylator [BioactivationRisk]"
+   },
+   {
+    "id": "BCHSQXIFMHWDDZ-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C)Cc1cc(O)cc2ccccc12",
+    "label": "BCHSQXIFMHWDDZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "DSPCPJFHUUUMEV-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C(=O)O)Cc1cccc2ccccc12",
+    "label": "DSPCPJFHUUUMEV-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IZJZLXQHMWUCIC-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)C#CC=CCNCc1cccc2ccccc12",
+    "label": "IZJZLXQHMWUCIC-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\""
+   },
+   {
+    "id": "MQRIUFVBEVFILS-UHFFFAOYSA-N",
+    "smiles": "CNCc1cccc2ccccc12",
+    "label": "MQRIUFVBEVFILS-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "GDVYJSHERGSSSX-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C)CC1=CC2OC2c3ccccc13",
+    "label": "GDVYJSHERGSSSX-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "GPEJUKJZTGFNKY-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)CO)Cc1cccc2ccccc12",
+    "label": "GPEJUKJZTGFNKY-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "AGDBKBUWDNTESH-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C=O)Cc1cccc2ccccc12",
+    "label": "AGDBKBUWDNTESH-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "MRCFKEQLOFLCJN-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)C#CC=CC[N](=Cc1cccc2ccccc12)C",
+    "label": "DOMXUEMWDBAQBQ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Iminium ion/Electrophilic alkylator [BioactivationRisk]"
+   },
+   {
+    "id": "CLRONLVZCCIYAU-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C)CC1=C2C=CC=CC2=CC3OC13",
+    "label": "DOMXUEMWDBAQBQ-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\""
+   },
+   {
+    "id": "XEOPMJPWXMNDRV-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C)CC1=CC=CC2=CC3OC3C=C12",
+    "label": "DOMXUEMWDBAQBQ-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\""
+   },
+   {
+    "id": "BKMLBWWVIIWEHS-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C)Cc1c(O)ccc2ccccc12",
+    "label": "DOMXUEMWDBAQBQ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "XQRHBYHDDOJZTM-UHFFFAOYSA-N",
+    "smiles": "CNCC=CC#CC(C)(C)C",
+    "label": "DOMXUEMWDBAQBQ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "XMHSNTUSSCQKAO-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)C#CC=CCNCc1cc(O)cc2ccccc12",
+    "label": "BCHSQXIFMHWDDZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "VIIKLPSZPHOJHV-UHFFFAOYSA-N",
+    "smiles": "OCc1cc(O)cc2ccccc12",
+    "label": "BCHSQXIFMHWDDZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "NKEUVBVFUZQWPJ-UHFFFAOYSA-N",
+    "smiles": "CNCc1cc(O)cc2ccccc12",
+    "label": "BCHSQXIFMHWDDZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "BENGZCSCQWTMAB-UHFFFAOYSA-N",
+    "smiles": "CNCC=CC#CC(C)(C)C(=O)O",
+    "label": "DSPCPJFHUUUMEV-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "BPFPPZPMUKILPU-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)C#CC=CCNCC1=CC2OC2c3ccccc13",
+    "label": "IZJZLXQHMWUCIC-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\""
+   },
+   {
+    "id": "CKGLMMKXUSSSAA-UHFFFAOYSA-N",
+    "smiles": "CC(C)(CO)C#CC=CCNCc1cccc2ccccc12",
+    "label": "IZJZLXQHMWUCIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "NVSYANRBXPURRQ-UHFFFAOYSA-N",
+    "smiles": "NCc1cccc2ccccc12",
+    "label": "IZJZLXQHMWUCIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "KOYRJVDLAOMJII-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C(=O)OC1OC(C(O)C(O)C1O)C(=O)O)Cc2cccc3ccccc23",
+    "label": "DSPCPJFHUUUMEV-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Acyl migration/Protein binding [BioactivationRisk]"
+   },
+   {
+    "id": "HLMXKUJHRUTHIL-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C#CC=CCNCc1cccc2ccccc12)C(=O)O",
+    "label": "DSPCPJFHUUUMEV-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "WHJJIUKYBPSJBO-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)C)CC1=CC(O)C(O)c2ccccc12",
+    "label": "GDVYJSHERGSSSX-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "XWKOYVRIRYSRSH-UHFFFAOYSA-N",
+    "smiles": "CN(CC=CC#CC(C)(C)COC1OC(C(O)C(O)C1O)C(=O)O)Cc2cccc3ccccc23",
+    "label": "GPEJUKJZTGFNKY-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 4,
+  "frame_class": "answered_with_network"
+ },
+ "5|2": {
+  "idx": 5,
+  "drug": "Felbamate",
+  "species": "atropaldehyde (2-phenylpropenal)",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "NC(=O)OCC(COC(N)=O)c1ccccc1",
+  "userid": "991",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 6,
+  "nodes": [
+   {
+    "id": "WKGXYQFOCVYPAC-UHFFFAOYSA-N",
+    "smiles": "NC(=O)OCC(COC(=O)N)c1ccccc1",
+    "label": "WKGXYQFOCVYPAC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Para-Hydroxylation/Quinone formation [BioactivationRisk]"
+   },
+   {
+    "id": "JQVQIZWJBLGVRW-UHFFFAOYSA-N",
+    "smiles": "NC(=O)OCC(CO)c1ccccc1",
+    "label": "JQVQIZWJBLGVRW-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder];Aldehyde/Schiff base formation [BioactivationRisk]"
+   },
+   {
+    "id": "PXBZEVLDFAKFLV-UHFFFAOYSA-N",
+    "smiles": "NC(=O)OCC(COC(=O)N)c1ccc(O)cc1",
+    "label": "WKGXYQFOCVYPAC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Para-Hydroxylation/Quinone formation [BioactivationRisk]"
+   },
+   {
+    "id": "XUCMSYZLYLONTH-UHFFFAOYSA-N",
+    "smiles": "NC(=O)OCC(C=O)c1ccccc1",
+    "label": "JQVQIZWJBLGVRW-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder];Aldehyde/Schiff base formation [BioactivationRisk]"
+   },
+   {
+    "id": "XJTCLBVJXILVQV-UHFFFAOYSA-N",
+    "smiles": "NC(=O)OCC(COC1OC(C(O)C(O)C1O)C(=O)O)c2ccccc2",
+    "label": "JQVQIZWJBLGVRW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QTDINDWUWJYIQM-UHFFFAOYSA-N",
+    "smiles": "NC(=O)OCC(CO)c1ccc(O)cc1",
+    "label": "JQVQIZWJBLGVRW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Para-Hydroxylation/Quinone formation [BioactivationRisk]"
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "6|2": {
+  "idx": 6,
+  "drug": "Halothane",
+  "species": "trifluoroacetyl chloride",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "FC(F)(F)C(Cl)Br",
+  "userid": "992",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 11,
+  "nodes": [
+   {
+    "id": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "smiles": "FC(F)(F)C(Cl)Br",
+    "label": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "RCFYUETYJXOJLN-UHFFFAOYSA-N",
+    "smiles": "FC(F)(F)[C]Cl",
+    "label": "RCFYUETYJXOJLN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "CTENKSWCSGOOLI-UHFFFAOYSA-N",
+    "smiles": "FC(F)(F)[CH]Cl",
+    "label": "CTENKSWCSGOOLI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "HTHNTJCVPNKCPZ-UHFFFAOYSA-N",
+    "smiles": "FC(=CCl)F",
+    "label": "HTHNTJCVPNKCPZ-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\";Epoxide/Alkylating agent [BioactivationRisk]"
+   },
+   {
+    "id": "CYXIKYKBLDZZNW-UHFFFAOYSA-N",
+    "smiles": "FC(F)(F)CCl",
+    "label": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ABEXJGCISBEISY-UHFFFAOYSA-N",
+    "smiles": "OC(Cl)(Br)C(F)(F)F",
+    "label": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "NBYWEYFBDHRDOS-UHFFFAOYSA-N",
+    "smiles": "FC(=C(Cl)Br)F",
+    "label": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "LDLJABNKKOUYOY-UHFFFAOYSA-N",
+    "smiles": "F[C](=CBr)(F)F",
+    "label": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ABPHHCAYKASLNN-UHFFFAOYSA-N",
+    "smiles": "NC(CCC(=O)NC(CSC(Br)C(F)(F)F)C(=O)NCC(=O)O)C(=O)O",
+    "label": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "BLTAVNFCTWQDTL-UHFFFAOYSA-N",
+    "smiles": "NC(CCC(=O)NC(CSC(Cl)C(F)(F)F)C(=O)NCC(=O)O)C(=O)O",
+    "label": "BCQZXOMGPXTTIC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "RVXNEMGXHQPWEU-UHFFFAOYSA-N",
+    "smiles": "FC1(F)OC1Cl",
+    "label": "HTHNTJCVPNKCPZ-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\";Epoxide/Alkylating agent [BioactivationRisk]"
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "7|2": {
+  "idx": 7,
+  "drug": "Isoniazid",
+  "species": "hydrazine",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "NNC(=O)c1ccncc1",
+  "userid": "993",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 2,
+  "nodes": [
+   {
+    "id": "QRXWMOHMRWLFEY-UHFFFAOYSA-N",
+    "smiles": "NNC(=O)c1ccncc1",
+    "label": "QRXWMOHMRWLFEY-UHFFFAOYSA-N",
+    "toxicityValue": 6,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder];imines derivatives [CovalentBinder];Michael Acceptor [CovalentBinder]\""
+   },
+   {
+    "id": "RAKKGUCRMIHZLN-UHFFFAOYSA-N",
+    "smiles": "NNC(=O)C1=CC=NC2OC12",
+    "label": "QRXWMOHMRWLFEY-UHFFFAOYSA-N",
+    "toxicityValue": 6,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder];imines derivatives [CovalentBinder];Michael Acceptor [CovalentBinder]\""
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "8|2": {
+  "idx": 8,
+  "drug": "Isoniazid",
+  "species": "acetylhydrazine",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "NNC(=O)c1ccncc1",
+  "userid": "994",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 2,
+  "nodes": [
+   {
+    "id": "QRXWMOHMRWLFEY-UHFFFAOYSA-N",
+    "smiles": "NNC(=O)c1ccncc1",
+    "label": "QRXWMOHMRWLFEY-UHFFFAOYSA-N",
+    "toxicityValue": 6,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder];imines derivatives [CovalentBinder];Michael Acceptor [CovalentBinder]\""
+   },
+   {
+    "id": "RAKKGUCRMIHZLN-UHFFFAOYSA-N",
+    "smiles": "NNC(=O)C1=CC=NC2OC12",
+    "label": "QRXWMOHMRWLFEY-UHFFFAOYSA-N",
+    "toxicityValue": 6,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder];imines derivatives [CovalentBinder];Michael Acceptor [CovalentBinder]\""
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "9|2": {
+  "idx": 9,
+  "drug": "Capecitabine",
+  "species": "5-fluorouracil (via 5'-DFUR)",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CCCCCOC(=O)Nc1nc(=O)n([C@@H]2O[C@H](C)[C@@H](O)[C@H]2O)cc1F",
+  "userid": "998",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "10|2": {
+  "idx": 10,
+  "drug": "Methanol",
+  "species": "formic acid (via formaldehyde)",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CO",
+  "userid": "999",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "answered_empty_network",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "11|2": {
+  "idx": 11,
+  "drug": "Ethylene glycol",
+  "species": "glycolic acid",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "OCCO",
+  "userid": "1000",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 7,
+  "nodes": [
+   {
+    "id": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+    "smiles": "OCCO",
+    "label": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder];Aldehyde/Schiff base formation [BioactivationRisk]"
+   },
+   {
+    "id": "WGCNASOHLSPBMP-UHFFFAOYSA-N",
+    "smiles": "OCC=O",
+    "label": "WGCNASOHLSPBMP-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "AEMRFAOFKBGASW-UHFFFAOYSA-N",
+    "smiles": "OCC(=O)O",
+    "label": "AEMRFAOFKBGASW-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "dione derivatives [CovalentBinder]"
+   },
+   {
+    "id": "ZPOANLXNWQACPS-UHFFFAOYSA-N",
+    "smiles": "OCCOC1OC(C(O)C(O)C1O)C(=O)O",
+    "label": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "GAPYETXMWCTXDQ-UHFFFAOYSA-N",
+    "smiles": "OCCOS(=O)(=O)O",
+    "label": "LYCAIKOWRPUZTN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "LEQAOMBKQFMDFZ-UHFFFAOYSA-N",
+    "smiles": "O=CC=O",
+    "label": "WGCNASOHLSPBMP-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Aldehyde/Schiff base formation [BioactivationRisk]"
+   },
+   {
+    "id": "MUBZPKHOEPUJKR-UHFFFAOYSA-N",
+    "smiles": "OC(=O)C(=O)O",
+    "label": "AEMRFAOFKBGASW-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "dione derivatives [CovalentBinder]"
+   }
+  ],
+  "attempts": 2,
+  "frame_class": "answered_with_network"
+ },
+ "12|2": {
+  "idx": 12,
+  "drug": "Ethylene glycol",
+  "species": "oxalic acid",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "OCCO",
+  "userid": "1001",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "13|2": {
+  "idx": 13,
+  "drug": "Methoxyflurane",
+  "species": "dichloroacetic acid",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "COC(F)(F)C(Cl)Cl",
+  "userid": "1002",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "14|2": {
+  "idx": 14,
+  "drug": "Leflunomide",
+  "species": "teriflunomide",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "Cc1oncc1C(=O)Nc1ccc(C(F)(F)F)cc1",
+  "userid": "1003",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "15|2": {
+  "idx": 15,
+  "drug": "Benzene",
+  "species": "benzene oxide",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "c1ccccc1",
+  "userid": "1004",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "answered_empty_network",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "16|2": {
+  "idx": 16,
+  "drug": "Benzene",
+  "species": "hydroquinone",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "c1ccccc1",
+  "userid": "1005",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "answered_empty_network",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "17|2": {
+  "idx": 17,
+  "drug": "Benzene",
+  "species": "1,4-benzoquinone",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "c1ccccc1",
+  "userid": "1006",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "answered_empty_network",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "18|2": {
+  "idx": 18,
+  "drug": "Terfenadine",
+  "species": "parent_is_the_hazard",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CC(C)(C)c1ccc(C(O)CCCN2CCC(C(O)(c3ccccc3)c3ccccc3)CC2)cc1",
+  "userid": "1007",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 16,
+  "nodes": [
+   {
+    "id": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)c1ccc(cc1)C(O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Iminium ion/Electrophilic alkylator [BioactivationRisk]"
+   },
+   {
+    "id": "KVVGKICWTXEOCG-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)c1ccc(cc1)C(O)CCC[N]2(O)CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "KVVGKICWTXEOCG-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "RWTNPBWLLIMQHL-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C(=O)O)c1ccc(cc1)C(O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "RWTNPBWLLIMQHL-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder]"
+   },
+   {
+    "id": "ZIQKFOOBIMENJF-UHFFFAOYSA-N",
+    "smiles": "CC(C)(CO)c1ccc(cc1)C(O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "ZIQKFOOBIMENJF-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "SMYNOPZGCCLROM-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C=O)c1ccc(cc1)C(O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "SMYNOPZGCCLROM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ULDQBDLLQRIFFV-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)c1ccc(cc1)C(O)CCC[N]2=CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Iminium ion/Electrophilic alkylator [BioactivationRisk]"
+   },
+   {
+    "id": "YCADFOXVGUGHRV-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)c1ccc(cc1)C(=O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "VCMCRKFUZIZTRQ-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)c1ccc(cc1)C(O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccc(O)cc4",
+    "label": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Para-Hydroxylation/Quinone formation [BioactivationRisk]"
+   },
+   {
+    "id": "RJYDGZONJPCAEY-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)c1ccc(cc1)C(O)CCCNCCC(CC=O)C(O)(c2ccccc2)c3ccccc3",
+    "label": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder]"
+   },
+   {
+    "id": "MNCXGJTWSBLJLJ-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C)c1ccc(cc1)C(O)CCCNCCC(CCO)C(O)(c2ccccc2)c3ccccc3",
+    "label": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ZMISODWVFHHWNR-UHFFFAOYSA-N",
+    "smiles": "OC(C1CCNCC1)(c2ccccc2)c3ccccc3",
+    "label": "GUGOEEXESWIERI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "MFJPHYKDKZPJKB-UHFFFAOYSA-N",
+    "smiles": "CC(C)(CO)c1ccc(cc1)C(O)CCC[N]2(O)CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "KVVGKICWTXEOCG-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QQBFSORHLWKNOT-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C(=O)O)c1ccc(cc1)C(O)CCCNCCC(CC=O)C(O)(c2ccccc2)c3ccccc3",
+    "label": "RWTNPBWLLIMQHL-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder]"
+   },
+   {
+    "id": "LRJKKBCURHJQMS-UHFFFAOYSA-N",
+    "smiles": "CC(C)(CO)c1ccc(cc1)C(O)CCCNCCC(CCO)C(O)(c2ccccc2)c3ccccc3",
+    "label": "ZIQKFOOBIMENJF-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "PUJUTCHSPGXOBS-UHFFFAOYSA-N",
+    "smiles": "CC(C)(CO)c1ccc(cc1)C(O)CCCNCCC(CC=O)C(O)(c2ccccc2)c3ccccc3",
+    "label": "ZIQKFOOBIMENJF-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder]"
+   },
+   {
+    "id": "NGAKDIWPTMPPFP-UHFFFAOYSA-N",
+    "smiles": "CC(C)(C(=O)O)c1ccc(cc1)C(=O)CCCN2CCC(CC2)C(O)(c3ccccc3)c4ccccc4",
+    "label": "RWTNPBWLLIMQHL-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "19|2": {
+  "idx": 19,
+  "drug": "Bosentan",
+  "species": "parent_is_the_hazard",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "COc1ccccc1Oc1c(NS(=O)(=O)c2ccc(C(C)(C)C)cc2)nc(-c2ncccn2)nc1OCCO",
+  "userid": "1008",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "20|2": {
+  "idx": 20,
+  "drug": "Tolcapone",
+  "species": "parent nitrocatechol (uncoupler)",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "Cc1ccc(C(=O)c2cc(O)c(O)c([N+](=O)[O-])c2)cc1",
+  "userid": "1009",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "21|2": {
+  "idx": 21,
+  "drug": "Perhexiline",
+  "species": "parent accumulates (CYP2D6 PM)",
+  "cohort": "n18",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "C1CCC(C(CC2CCCCN2)C2CCCCC2)CC1",
+  "userid": "1010",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "22|2": {
+  "idx": 22,
+  "drug": "Trichloroethylene",
+  "species": "S-(1,2-dichlorovinyl)-L-cysteine (DCVC)",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "ClC=C(Cl)Cl",
+  "userid": "1011",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 3,
+  "nodes": [
+   {
+    "id": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+    "smiles": "ClC=C(Cl)Cl",
+    "label": "XSTXAVWGXDQKEL-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\";Epoxide/Alkylating agent [BioactivationRisk]"
+   },
+   {
+    "id": "CMMXCVYESRODNH-UHFFFAOYSA-N",
+    "smiles": "ClC1OC1(Cl)Cl",
+    "label": "CMMXCVYESRODNH-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "FBCCMZVIWNDFMO-UHFFFAOYSA-N",
+    "smiles": "ClC(Cl)C(=O)Cl",
+    "label": "CMMXCVYESRODNH-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 3,
+  "frame_class": "answered_with_network"
+ },
+ "23|2": {
+  "idx": 23,
+  "drug": "Diethylene glycol",
+  "species": "diglycolic acid (DGA)",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "OCCOCCO",
+  "userid": "1012",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "no_frame_received",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "24|2": {
+  "idx": 24,
+  "drug": "Parathion",
+  "species": "paraoxon (diethyl 4-nitrophenyl phosphate)",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CCOP(=S)(OCC)Oc1ccc([N+](=O)[O-])cc1",
+  "userid": "1013",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 3,
+  "nodes": [
+   {
+    "id": "LCCNCVORNKJIRZ-UHFFFAOYSA-N",
+    "smiles": "CCOP(=S)(OCC)Oc1ccc(cc1)[N+](=O)[O-]",
+    "label": "LCCNCVORNKJIRZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Nitroaromatic/Nitrenium ion [BioactivationRisk]"
+   },
+   {
+    "id": "DIKOHIKCUWASMX-UHFFFAOYSA-N",
+    "smiles": "CCOP(=S)(OCC)Oc1ccc(cc1)N=O",
+    "label": "DIKOHIKCUWASMX-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "DIRGQHCWAPBACC-UHFFFAOYSA-N",
+    "smiles": "CCOP(=S)(OCC)Oc1ccc(NO)cc1",
+    "label": "LCCNCVORNKJIRZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Nitroaromatic/Nitrenium ion [BioactivationRisk]"
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "25|2": {
+  "idx": 25,
+  "drug": "n-Hexane",
+  "species": "2,5-hexanedione",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CCCCCC",
+  "userid": "1014",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 13,
+  "nodes": [
+   {
+    "id": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+    "smiles": "CCCCCC",
+    "label": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "JARKCYVAAOWBJS-UHFFFAOYSA-N",
+    "smiles": "CCCCCC=O",
+    "label": "JARKCYVAAOWBJS-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ZSIAUFGUXNUGDI-UHFFFAOYSA-N",
+    "smiles": "CCCCCCO",
+    "label": "ZSIAUFGUXNUGDI-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder];Aldehyde/Schiff base formation [BioactivationRisk]"
+   },
+   {
+    "id": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+    "smiles": "CCCCC(=O)C",
+    "label": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QNVRIHYSUZMSGM-UHFFFAOYSA-N",
+    "smiles": "CCCCC(C)O",
+    "label": "QNVRIHYSUZMSGM-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+    "smiles": "CCCCCC(=O)O",
+    "label": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ZOCHHNOQQHDWHG-UHFFFAOYSA-N",
+    "smiles": "CCCC(O)CC",
+    "label": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "OHMBHFSEKCCCBW-UHFFFAOYSA-N",
+    "smiles": "CC(O)CCC(C)O",
+    "label": "QNVRIHYSUZMSGM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "HPMGFDVTYHWBAG-UHFFFAOYSA-N",
+    "smiles": "CCCC(O)CC(=O)O",
+    "label": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ABIKNKURIGPIRJ-UHFFFAOYSA-N",
+    "smiles": "CCC(O)CCC(=O)O",
+    "label": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "YDCRNMJQROAWFT-UHFFFAOYSA-N",
+    "smiles": "CC(O)CCCC(=O)O",
+    "label": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IDUWTCGPAPTSFB-UHFFFAOYSA-N",
+    "smiles": "CCCCCCOS(=O)(=O)O",
+    "label": "ZSIAUFGUXNUGDI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "VKBCLUYZBKMIFB-UHFFFAOYSA-N",
+    "smiles": "CCCCCCOC1OC(C(O)C(O)C1O)C(=O)O",
+    "label": "ZSIAUFGUXNUGDI-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 4,
+  "frame_class": "answered_with_network"
+ },
+ "26|2": {
+  "idx": 26,
+  "drug": "2-Hexanone (methyl n-butyl ketone)",
+  "species": "2,5-hexanedione",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CCCCC(C)=O",
+  "userid": "1015",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 11,
+  "nodes": [
+   {
+    "id": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+    "smiles": "CCCCC(=O)C",
+    "label": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "OJVAMHKKJGICOG-UHFFFAOYSA-N",
+    "smiles": "CC(=O)CCC(=O)C",
+    "label": "OJVAMHKKJGICOG-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "ZSDLLTJVENEIDW-UHFFFAOYSA-N",
+    "smiles": "CC(O)CCC(=O)C",
+    "label": "ZSDLLTJVENEIDW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "OHMBHFSEKCCCBW-UHFFFAOYSA-N",
+    "smiles": "CC(O)CCC(C)O",
+    "label": "OHMBHFSEKCCCBW-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "QNVRIHYSUZMSGM-UHFFFAOYSA-N",
+    "smiles": "CCCCC(C)O",
+    "label": "QNVRIHYSUZMSGM-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "UALYCKSVHDYQRP-UHFFFAOYSA-N",
+    "smiles": "CC(=O)CCCCO",
+    "label": "UALYCKSVHDYQRP-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "MGTZCLMLSSAXLD-UHFFFAOYSA-N",
+    "smiles": "CC(=O)CCCC(=O)O",
+    "label": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "ODWYTDVNWFBCLV-UHFFFAOYSA-N",
+    "smiles": "CCC(O)CC(=O)C",
+    "label": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "TXGJTWACJNYNOJ-UHFFFAOYSA-N",
+    "smiles": "CCC(O)CC(C)O",
+    "label": "QNVRIHYSUZMSGM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QCIYAEYRVFUFAP-UHFFFAOYSA-N",
+    "smiles": "CCCC(O)C(C)O",
+    "label": "QNVRIHYSUZMSGM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "UCAQDIQSNVAWBD-UHFFFAOYSA-N",
+    "smiles": "CC(=O)CCCC=O",
+    "label": "UALYCKSVHDYQRP-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"ketones derivatives [CovalentBinder];aldehydes derivatives [CovalentBinder]\";Aldehyde/Schiff base formation [BioactivationRisk]"
+   }
+  ],
+  "attempts": 4,
+  "frame_class": "answered_with_network"
+ },
+ "27|2": {
+  "idx": 27,
+  "drug": "Vinyl chloride",
+  "species": "chloroethylene oxide (2-chlorooxirane)",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "C=CCl",
+  "userid": "1016",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 3,
+  "nodes": [
+   {
+    "id": "BZHJMEDXRYGGRV-UHFFFAOYSA-N",
+    "smiles": "ClC=C",
+    "label": "BZHJMEDXRYGGRV-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\";Epoxide/Alkylating agent [BioactivationRisk]"
+   },
+   {
+    "id": "WBNCHVFLFSFIGK-UHFFFAOYSA-N",
+    "smiles": "ClC1CO1",
+    "label": "WBNCHVFLFSFIGK-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "VVKFXODVPQSIHU-UHFFFAOYSA-N",
+    "smiles": "OCC(O)Cl",
+    "label": "WBNCHVFLFSFIGK-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "28|2": {
+  "idx": 28,
+  "drug": "4-Aminobiphenyl",
+  "species": "N-hydroxy-4-aminobiphenyl",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "Nc1ccc(-c2ccccc2)cc1",
+  "userid": "1017",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 17,
+  "nodes": [
+   {
+    "id": "DMVOXQPQNTYEKQ-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(cc1)c2ccccc2",
+    "label": "DMVOXQPQNTYEKQ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox]"
+   },
+   {
+    "id": "MYVLYOJYVMLSFA-UHFFFAOYSA-N",
+    "smiles": "ONc1ccc(cc1)c2ccccc2",
+    "label": "MYVLYOJYVMLSFA-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "JMYPKNRKMHLPKS-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(cc1)c2ccccc2O",
+    "label": "JMYPKNRKMHLPKS-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox]"
+   },
+   {
+    "id": "LLRWRZXFCFYZCL-UHFFFAOYSA-N",
+    "smiles": "O=Nc1ccc(cc1)c2ccccc2",
+    "label": "LLRWRZXFCFYZCL-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "COBKZOTUEVJZMF-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(c(O)c1)c2ccccc2",
+    "label": "COBKZOTUEVJZMF-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ILGJVPVZCNNBKI-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(cc1O)c2ccccc2",
+    "label": "ILGJVPVZCNNBKI-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox];Para-Hydroxylation/Quinone formation [BioactivationRisk]"
+   },
+   {
+    "id": "UUYJYDILAMMXGM-UHFFFAOYSA-N",
+    "smiles": "CNc1ccc(cc1)c2ccccc2",
+    "label": "UUYJYDILAMMXGM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "LQZZZAFQKXTFKH-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(cc1)c2ccc(O)cc2",
+    "label": "LQZZZAFQKXTFKH-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox]"
+   },
+   {
+    "id": "DFWNGAZZEUXOOJ-UHFFFAOYSA-N",
+    "smiles": "OC1C(Nc2ccc(cc2)c3ccccc3)OC(C(O)C1O)C(=O)O",
+    "label": "DMVOXQPQNTYEKQ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "UMRVFYHUKNMTTC-UHFFFAOYSA-N",
+    "smiles": "OC1C(ONc2ccc(cc2)c3ccccc3)OC(C(O)C1O)C(=O)O",
+    "label": "MYVLYOJYVMLSFA-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "MMVAWBIOMJBQHT-UHFFFAOYSA-N",
+    "smiles": "OS(=O)(=O)ONc1ccc(cc1)c2ccccc2",
+    "label": "MYVLYOJYVMLSFA-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ZOKAFVOPDBLZGO-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(cc1)c2ccccc2OC3OC(C(O)C(O)C3O)C(=O)O",
+    "label": "JMYPKNRKMHLPKS-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox]"
+   },
+   {
+    "id": "SZCTZIYFFPQREU-UHFFFAOYSA-N",
+    "smiles": "OC1C(Nc2ccc(c(O)c2)c3ccccc3)OC(C(O)C1O)C(=O)O",
+    "label": "COBKZOTUEVJZMF-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "KXRYKIZRDIJMQA-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(cc1O)c2ccc(O)cc2",
+    "label": "ILGJVPVZCNNBKI-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox];Para-Hydroxylation/Quinone formation [BioactivationRisk]"
+   },
+   {
+    "id": "DHOHYGSKPBAVET-UHFFFAOYSA-N",
+    "smiles": "Oc1ccccc1c2ccc(cc2)N=O",
+    "label": "LLRWRZXFCFYZCL-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Ortho-Hydroxylation/Catechol pathway [BioactivationRisk]"
+   },
+   {
+    "id": "CYCPXOQAYQJEBC-UHFFFAOYSA-N",
+    "smiles": "CN(C)c1ccc(cc1)c2ccccc2",
+    "label": "UUYJYDILAMMXGM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "KBYZFWQTWQMYEN-UHFFFAOYSA-N",
+    "smiles": "Nc1ccc(cc1)c2ccc(OC3OC(C(O)C(O)C3O)C(=O)O)cc2",
+    "label": "LQZZZAFQKXTFKH-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Aniline [GenoTox]"
+   }
+  ],
+  "attempts": 2,
+  "frame_class": "answered_with_network"
+ },
+ "29|2": {
+  "idx": 29,
+  "drug": "Dichloromethane",
+  "species": "carbon monoxide",
+  "cohort": "new",
+  "measured": "N",
+  "level": 2,
+  "parent_smiles": "ClCCl",
+  "userid": "1018",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 2,
+  "nodes": [
+   {
+    "id": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+    "smiles": "ClCCl",
+    "label": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "GJYVZUKSNFSLCL-UHFFFAOYSA-N",
+    "smiles": "OC(Cl)Cl",
+    "label": "YMWUJEATGCHHMB-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ },
+ "30|2": {
+  "idx": 30,
+  "drug": "Ethanol",
+  "species": "acetaldehyde",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CCO",
+  "userid": "1019",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 5,
+  "nodes": [
+   {
+    "id": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "smiles": "CCO",
+    "label": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder];Aldehyde/Schiff base formation [BioactivationRisk]"
+   },
+   {
+    "id": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+    "smiles": "CC=O",
+    "label": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IWJBVMJWSPZNJH-UHFFFAOYSA-N",
+    "smiles": "CCOC1OC(C(O)C(O)C1O)C(=O)O",
+    "label": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "KIWBPDUYBMNFTB-UHFFFAOYSA-N",
+    "smiles": "CCOS(=O)(=O)O",
+    "label": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+    "smiles": "CC(=O)O",
+    "label": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 2,
+  "frame_class": "answered_with_network"
+ },
+ "31|2": {
+  "idx": 31,
+  "drug": "Inorganic arsenic (arsenite)",
+  "species": "monomethylarsonous acid (MMA(III))",
+  "cohort": "new",
+  "measured": "N",
+  "level": 2,
+  "parent_smiles": "O[As](O)O",
+  "userid": "1020",
+  "submit_error": null,
+  "ok": false,
+  "n_nodes": 0,
+  "nodes": [],
+  "attempts": 6,
+  "frame_class": "answered_empty_network",
+  "fetch_error": "empty_graph_after_retries"
+ },
+ "32|2": {
+  "idx": 32,
+  "drug": "Pulegone (pennyroyal oil)",
+  "species": "menthofuran",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "CC(C)=C1CC[C@@H](C)CC1=O",
+  "userid": "1021",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 17,
+  "nodes": [
+   {
+    "id": "NZGWDASTMWDZIW-UHFFFAOYSA-N",
+    "smiles": "CC1CCC(=C(C)C)C(=O)C1",
+    "label": "NZGWDASTMWDZIW-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "XGBASXCCPJAHTI-UHFFFAOYSA-N",
+    "smiles": "CC1CCC(=C(C)CO)C(=O)C1",
+    "label": "XGBASXCCPJAHTI-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "GYPCMTUGTVAJCJ-UHFFFAOYSA-N",
+    "smiles": "CC1CC(=O)C(=C(C)C)CC1O",
+    "label": "GYPCMTUGTVAJCJ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "FWIOVYJXIRINIR-UHFFFAOYSA-N",
+    "smiles": "CC(=C1CCC(C)(O)CC1=O)C",
+    "label": "FWIOVYJXIRINIR-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "LCGYPJZZZHMMEH-UHFFFAOYSA-N",
+    "smiles": "CC1CC(O)C(=C(C)C)C(=O)C1",
+    "label": "LCGYPJZZZHMMEH-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "NFLGAXVYCFJBMK-UHFFFAOYSA-N",
+    "smiles": "CC(C)C1CCC(C)CC1=O",
+    "label": "NFLGAXVYCFJBMK-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "JGVWYJDASSSGEK-UHFFFAOYSA-N",
+    "smiles": "CC1CCC(=C(C)C)C(O)C1",
+    "label": "NZGWDASTMWDZIW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "OFUGTKAUAMKFPM-UHFFFAOYSA-N",
+    "smiles": "CC1CCC2(OC2(C)C)C(=O)C1",
+    "label": "NZGWDASTMWDZIW-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Epoxide, Thioepoxide, or Aziridine [GenoTox];Oxiranes [CovalentBinder]\";Epoxide/Alkylating agent [BioactivationRisk]"
+   },
+   {
+    "id": "NUCHWNAYMVPXPE-UHFFFAOYSA-N",
+    "smiles": "CC1CCC(=C(C)COC2OC(C(O)C(O)C2O)C(=O)O)C(=O)C1",
+    "label": "XGBASXCCPJAHTI-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "NUMYELOTJWNJMX-UHFFFAOYSA-N",
+    "smiles": "CC1CC(=O)C(=C(C)C)CC1OC2OC(C(O)C(O)C2O)C(=O)O",
+    "label": "GYPCMTUGTVAJCJ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "XLFDWVAIENWKIY-UHFFFAOYSA-N",
+    "smiles": "CC(=C1CCC(C)(CC1=O)OC2OC(C(O)C(O)C2O)C(=O)O)C",
+    "label": "FWIOVYJXIRINIR-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "YZVMCXQTIHSZIY-UHFFFAOYSA-N",
+    "smiles": "CC1CC(OC2OC(C(O)C(O)C2O)C(=O)O)C(=C(C)C)C(=O)C1",
+    "label": "LCGYPJZZZHMMEH-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "RBXRHMLPBUCXEL-UHFFFAOYSA-N",
+    "smiles": "CC(C)C1CCC(CO)CC1=O",
+    "label": "NFLGAXVYCFJBMK-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "NOOLISFMXDJSKH-UHFFFAOYSA-N",
+    "smiles": "CC(C)C1CCC(C)CC1O",
+    "label": "NFLGAXVYCFJBMK-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "MITMEWYOGQSHSC-UHFFFAOYSA-N",
+    "smiles": "CC(C)C1CCC(C)(O)CC1=O",
+    "label": "NFLGAXVYCFJBMK-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "OVVORYLZOZFTDP-UHFFFAOYSA-N",
+    "smiles": "CC(CO)C1CCC(C)CC1=O",
+    "label": "NFLGAXVYCFJBMK-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   },
+   {
+    "id": "QNZZGEDTDYWNFN-UHFFFAOYSA-N",
+    "smiles": "CC1CCC(C(=O)C1)C(C)(C)O",
+    "label": "NFLGAXVYCFJBMK-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder]"
+   }
+  ],
+  "attempts": 2,
+  "frame_class": "answered_with_network"
+ },
+ "33|2": {
+  "idx": 33,
+  "drug": "Flucloxacillin",
+  "species": "5'-hydroxymethylflucloxacillin",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "Cc1onc(-c2c(F)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+  "userid": "1022",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 9,
+  "nodes": [
+   {
+    "id": "UIOFUWFRIANQPC-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)NC2C3SC(C)(C)C(N3C2=O)C(=O)O)c4c(F)cccc4Cl",
+    "label": "UIOFUWFRIANQPC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder]"
+   },
+   {
+    "id": "UMOYPMWWCCHSLY-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)NC2C3SC(C)(CO)C(N3C2=O)C(=O)O)c4c(F)cccc4Cl",
+    "label": "UMOYPMWWCCHSLY-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder]"
+   },
+   {
+    "id": "BQMCZGKFWDPYPS-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)NC2C3N(C(C(=O)O)C(C)(C)S3(=O)=O)C2=O)c4c(F)cccc4Cl",
+    "label": "BQMCZGKFWDPYPS-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder]"
+   },
+   {
+    "id": "ZUBWLMQDPXVIGD-UHFFFAOYSA-N",
+    "smiles": "CC1(C)SC2C(NC(=O)c3c(CO)onc3c4c(F)cccc4Cl)C(=O)N2C1C(=O)O",
+    "label": "UIOFUWFRIANQPC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder]"
+   },
+   {
+    "id": "PQDRHYMSCHJKLE-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)NC2C3SC(C)(C)C(=[N]3C2=O)C(=O)O)c4c(F)cccc4Cl",
+    "label": "UIOFUWFRIANQPC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder];Iminium ion/Electrophilic alkylator [BioactivationRisk]"
+   },
+   {
+    "id": "REIPZLFZMOQHJT-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)O)c2c(F)cccc2Cl",
+    "label": "UIOFUWFRIANQPC-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "SGBXVURRRKFMIS-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)NC2C3SC(C)(C)C(N3C2=O)C(=O)O)c4c(F)cc(O)cc4Cl",
+    "label": "UIOFUWFRIANQPC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder]"
+   },
+   {
+    "id": "LXYBMCSRSWYPMS-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)NC2C3SC(CO)(CO)C(N3C2=O)C(=O)O)c4c(F)cccc4Cl",
+    "label": "UMOYPMWWCCHSLY-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder]"
+   },
+   {
+    "id": "PNUPKSCASVKNCU-UHFFFAOYSA-N",
+    "smiles": "Cc1onc(c1C(=O)NC2C3N(C(C(=O)O)C(C)(CO)S3(=O)=O)C2=O)c4c(F)cccc4Cl",
+    "label": "BQMCZGKFWDPYPS-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "Beta-Lactams [CovalentBinder]"
+   }
+  ],
+  "attempts": 2,
+  "frame_class": "answered_with_network"
+ },
+ "34|2": {
+  "idx": 34,
+  "drug": "Codeine",
+  "species": "morphine",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "COc1ccc2c3c1O[C@H]1[C@@H](O)C=C[C@H]4[C@@H](C2)N(C)CC[C@@]341",
+  "userid": "1023",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 24,
+  "nodes": [
+   {
+    "id": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3C4C=CC(O)C5Oc1c2C45CCN3C",
+    "label": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3NCCC45C(Oc1c24)C(O)C=CC35",
+    "label": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "BQJCRHHNABKAKU-UHFFFAOYSA-N",
+    "smiles": "CN1CCC23C4Oc5c(O)ccc(CC1C2C=CC4O)c35",
+    "label": "BQJCRHHNABKAKU-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "HFQVWDIHMNAVSR-UHFFFAOYSA-N",
+    "smiles": "CNCCC12C3Oc4c(OC)ccc(CC(=O)C1C=CC3O)c24",
+    "label": "HFQVWDIHMNAVSR-UHFFFAOYSA-N",
+    "toxicityValue": 5,
+    "toxicityName": "\"Ortho-tert-Butylphenol [EndocrineTox];ketones derivatives [CovalentBinder];2-methoxyphenol(thio) [LatentReactivity]\""
+   },
+   {
+    "id": "WAEXKFONHRHFBZ-UHFFFAOYSA-N",
+    "smiles": "CN1CCC23C4Oc5c(OC6OC(C(O)C(O)C6O)C(=O)O)ccc(CC1C2C=CC4O)c35",
+    "label": "WAEXKFONHRHFBZ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "GNJCUHZOSOYIEC-UHFFFAOYSA-N",
+    "smiles": "CN1CCC23C4Oc5c(O)ccc(CC1C2C=CC4OC6OC(C(O)C(O)C6O)C(=O)O)c35",
+    "label": "GNJCUHZOSOYIEC-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "XYYVYLMBEZUESM-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3C4C=CC(=O)C5Oc1c2C45CCN3C",
+    "label": "XYYVYLMBEZUESM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "RKDXBGXHUVVKAB-UHFFFAOYSA-N",
+    "smiles": "CNC1Cc2ccc(OC)c3OC4C(O)C=CC1C4(CCO)c23",
+    "label": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "HTYQHHZNAFCPNF-UHFFFAOYSA-N",
+    "smiles": "CNCCC12C3Oc4c(OC)ccc(CC(O)C1C=CC3O)c24",
+    "label": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "YJKILAYYHLJTLJ-UHFFFAOYSA-N",
+    "smiles": "CNC1Cc2ccc(OC)c3OC4C(O)C=CC1C4(CC=O)c23",
+    "label": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder]"
+   },
+   {
+    "id": "JIYGLXDCNSTUSY-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3C4C=CC(OS(=O)(=O)O)C5Oc1c2C45CCN3C",
+    "label": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "CRWVOYRJXPDBPM-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3C4C=CC(OC5OC(C(O)C(O)C5O)C(=O)O)C6Oc1c2C46CCN3C",
+    "label": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ONBWJWYUHXVEJS-UHFFFAOYSA-N",
+    "smiles": "OC1C=CC2C3Cc4ccc(O)c5OC1C2(CCN3)c45",
+    "label": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "2-methoxyphenol(thio) [LatentReactivity]"
+   },
+   {
+    "id": "CFAZKIWBTJTTIG-UHFFFAOYSA-M",
+    "smiles": "COc1ccc2CC3NCCC45C(Oc1c24)C(OS(=O)(=O)[O-])C=CC35",
+    "label": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "YWEYZPZIMCQHFM-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3NCCC45C(Oc1c24)C(OC6OC(C(O)C(O)C6O)C(=O)O)C=CC35",
+    "label": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "ZZBLUZJGDFGZTM-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3NCCC4(C(O)C(O)C=CC34)c2c1O",
+    "label": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Ortho-tert-Butylphenol [EndocrineTox];2-methoxyphenol(thio) [LatentReactivity]\""
+   },
+   {
+    "id": "RPIHSSICXYUAKD-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3NCCC4(C3C=CC(O)C4=O)c2c1O",
+    "label": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Ortho-tert-Butylphenol [EndocrineTox];2-methoxyphenol(thio) [LatentReactivity]\""
+   },
+   {
+    "id": "UOMNIUHLZUBBJT-UHFFFAOYSA-N",
+    "smiles": "CNCCC12C(C=CC(O)C1=O)C(=O)Cc3ccc(OC)c(O)c23",
+    "label": "HFQVWDIHMNAVSR-UHFFFAOYSA-N",
+    "toxicityValue": 5,
+    "toxicityName": "\"Ortho-tert-Butylphenol [EndocrineTox];ketones derivatives [CovalentBinder];2-methoxyphenol(thio) [LatentReactivity]\""
+   },
+   {
+    "id": "RRCRXLQJRPFWCA-UHFFFAOYSA-N",
+    "smiles": "CNCCC12C3Oc4c(O)ccc(CC(=O)C1C=CC3O)c24",
+    "label": "HFQVWDIHMNAVSR-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"ketones derivatives [CovalentBinder];2-methoxyphenol(thio) [LatentReactivity]\""
+   },
+   {
+    "id": "CFAZKIWBTJTTIG-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3NCCC45C(Oc1c24)C(OS(=O)(=O)O)C=CC35",
+    "label": "HKOIXWVRNLGFOR-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "UEMQCYWLMNLODZ-UHFFFAOYSA-N",
+    "smiles": "CN1CCC23C4Oc5c(OS(=O)(=O)O)ccc(CC1C2C=CC4O)c35",
+    "label": "BQJCRHHNABKAKU-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "PFBSOANQDDTNGJ-UHFFFAOYSA-N",
+    "smiles": "CN1CCC23C4C=CC(=O)C2Oc5c(O)ccc(CC14)c35",
+    "label": "BQJCRHHNABKAKU-UHFFFAOYSA-N",
+    "toxicityValue": 4,
+    "toxicityName": "\"Michael Acceptor [CovalentBinder];2-methoxyphenol(thio) [LatentReactivity]\";\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "JIYGLXDCNSTUSY-UHFFFAOYSA-M",
+    "smiles": "COc1ccc2CC3C4C=CC(OS(=O)(=O)[O-])C5Oc1c2C45CCN3C",
+    "label": "OROGSEYTTFOCAN-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "LLPOLZWFYMWNKH-UHFFFAOYSA-N",
+    "smiles": "COc1ccc2CC3C4CCC(=O)C5Oc1c2C45CCN3C",
+    "label": "XYYVYLMBEZUESM-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 2,
+  "frame_class": "answered_with_network"
+ },
+ "35|2": {
+  "idx": 35,
+  "drug": "Tramadol",
+  "species": "O-desmethyltramadol (M1)",
+  "cohort": "new",
+  "measured": "Y",
+  "level": 2,
+  "parent_smiles": "COc1cccc([C@@]2(O)CCCC[C@@H]2CN(C)C)c1",
+  "userid": "1024",
+  "submit_error": null,
+  "ok": true,
+  "n_nodes": 32,
+  "nodes": [
+   {
+    "id": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCCC2CN(C)C",
+    "label": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "UWJUQVWARXYRCG-UHFFFAOYSA-N",
+    "smiles": "CN(C)CC1CCCCC1(O)c2cccc(O)c2",
+    "label": "UWJUQVWARXYRCG-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCCC2C[N](C)(C)O",
+    "label": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "VUMQHLSPUAFKKK-UHFFFAOYSA-N",
+    "smiles": "CNCC1CCCCC1(O)c2cccc(OC)c2",
+    "label": "VUMQHLSPUAFKKK-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder]"
+   },
+   {
+    "id": "RYYNDUCVHLCZNL-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCC(O)C2CN(C)C",
+    "label": "RYYNDUCVHLCZNL-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QCWKUPGOTSLQPQ-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)C(O)CCCC2CN(C)C",
+    "label": "QCWKUPGOTSLQPQ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCC(O)CC2CN(C)C",
+    "label": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "LQJLLAOISDVBJM-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CC(O)CCC2CN(C)C",
+    "label": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "XTCULUWYZZLUIF-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCCC2CO",
+    "label": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "JBBJXFIRNFCJFI-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCCC2C=[N](C)C",
+    "label": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": "Iminium ion/Electrophilic alkylator [BioactivationRisk]"
+   },
+   {
+    "id": "PSDVPXKQPXSJTP-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCCC2C=O",
+    "label": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "aldehydes derivatives [CovalentBinder]"
+   },
+   {
+    "id": "CCAXMZMXKGWCIF-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(CCCCC2CN(C)C)OC3OC(C(O)C(O)C3O)C(=O)O",
+    "label": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "NGLQSZJCGVZEOA-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(CCCCC2CN(C)C)OS(=O)(=O)O",
+    "label": "TVYLLZQTGLZFBW-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "FDZPQJYMSANEJL-UHFFFAOYSA-N",
+    "smiles": "CN(C)CC1CCCCC1(OC2OC(C(O)C(O)C2O)C(=O)O)c3cccc(O)c3",
+    "label": "UWJUQVWARXYRCG-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "VCCNKHYVRVJCCU-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(CCCCC2C[N](C)(C)O)OC3OC(C(O)C(O)C3O)C(=O)O",
+    "label": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IQJJRXIMNCISSF-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCC(O)C2C[N](C)(C)O",
+    "label": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "BCENNFNBJAYBAZ-UHFFFAOYSA-N",
+    "smiles": "CN(C)CC1C(O)CCCC1(O)c2cccc(O)c2",
+    "label": "RYYNDUCVHLCZNL-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "GVPWBUNELCSCBT-UHFFFAOYSA-N",
+    "smiles": "CN(C)CC1CCCC(O)C1(O)c2cccc(O)c2",
+    "label": "QCWKUPGOTSLQPQ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "MUSGPVIXARIOKJ-UHFFFAOYSA-N",
+    "smiles": "C[N](C)(O)CC1CCCCC1(O)c2cccc(O)c2",
+    "label": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "IVWBOPHGRKFEDQ-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCC(O)CC2C[N](C)(C)O",
+    "label": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "UMRDYHPIXSNLHH-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CC(O)CCC2C[N](C)(C)O",
+    "label": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "SEYGTSQXLQQXDJ-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCC(CC2CN(C)C)OS(=O)(=O)O",
+    "label": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "GXIZPLONKOHCSN-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)C(O)CCCC2C[N](C)(C)O",
+    "label": "XWUFDFLIZNNYFT-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "HLIFTMQOOMHUAU-UHFFFAOYSA-N",
+    "smiles": "CNCC1CC(O)CCC1(O)c2cccc(OC)c2",
+    "label": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "YOWLWLNDQBWXRF-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCC(=O)CC2CN(C)C",
+    "label": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "toxicityValue": 3,
+    "toxicityName": "ketones derivatives [CovalentBinder];\u03b1,\u03b2-Unsaturated ketone formation [BioactivationRisk]"
+   },
+   {
+    "id": "YSESECASZVDVDU-UHFFFAOYSA-N",
+    "smiles": "CN(C)CC1CC(O)CCC1(O)c2cccc(O)c2",
+    "label": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "SEYGTSQXLQQXDJ-UHFFFAOYSA-M",
+    "smiles": "COc1cccc(c1)C2(O)CCC(CC2CN(C)C)OS(=O)(=O)[O-]",
+    "label": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "QNPPIKMBCJUUTG-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCCCC2CN",
+    "label": "VUMQHLSPUAFKKK-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "CJXNQQLTDXASSR-UHFFFAOYSA-N",
+    "smiles": "CNCC1CCCCC1(O)c2cccc(O)c2",
+    "label": "VUMQHLSPUAFKKK-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "HOQDSRHCQWZPPW-UHFFFAOYSA-N",
+    "smiles": "COc1cccc(c1)C2(O)CCC(CC2CN(C)C)OC3OC(C(O)C(O)C3O)C(=O)O",
+    "label": "RWIUHNHTWWCEGZ-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "DSBGQRZOJXSECT-UHFFFAOYSA-N",
+    "smiles": "CN(C)CC1CCCCC1(O)c2cccc(OC3OC(C(O)C(O)C3O)C(=O)O)c2",
+    "label": "UWJUQVWARXYRCG-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   },
+   {
+    "id": "BIRFTQSHSOIISL-UHFFFAOYSA-N",
+    "smiles": "CN(C)CC1CCCCC1(O)c2cccc(OS(=O)(=O)O)c2",
+    "label": "UWJUQVWARXYRCG-UHFFFAOYSA-N",
+    "toxicityValue": 0,
+    "toxicityName": ""
+   }
+  ],
+  "attempts": 1,
+  "frame_class": "answered_with_network"
+ }
+}

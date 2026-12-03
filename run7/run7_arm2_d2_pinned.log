@@ -1,0 +1,61 @@
+GLORYx rules compiled: 260
+GLORYx rules NOT compiled: 0
+self-check: paracetamol -> 13 products in one step (need >=10), NAPQI present: True
+  Acetaminophen          NAPQI (N-acetyl-p-benzoquinone imi bag=   147 hit=True  [0s]
+  Valproic acid          4-ene-valproic acid                bag=   160 hit=True  [0s]
+  Ifosfamide             chloroacetaldehyde                 bag=   469 hit=True  [1s]
+  Cyclophosphamide       acrolein                           bag=   321 hit=False  [1s]
+  Terbinafine            TBF-A (E-6,6-dimethylhept-2-en-4-y bag=   414 hit=True  [2s]
+  Felbamate              atropaldehyde (2-phenylpropenal)   bag=   151 hit=False  [0s]
+  Halothane              trifluoroacetyl chloride           bag=    28 hit=True  [0s]
+  Isoniazid              hydrazine                          bag=    81 hit=True  [0s]
+  Isoniazid              acetylhydrazine                    bag=    81 hit=True  [0s]
+  Capecitabine           5-fluorouracil (via 5'-DFUR)       bag=   876 hit=True  [3s]
+  Methanol               formic acid (via formaldehyde)     bag=    34 hit=True  [0s]
+  Ethylene glycol        glycolic acid                      bag=    53 hit=True  [0s]
+  Ethylene glycol        oxalic acid                        bag=    53 hit=True  [0s]
+  Methoxyflurane         dichloroacetic acid                bag=    37 hit=False  [0s]
+  Leflunomide            teriflunomide                      bag=   124 hit=False  [0s]
+  Benzene                benzene oxide                      bag=    10 hit=False  [0s]
+  Benzene                hydroquinone                       bag=    10 hit=True  [0s]
+  Benzene                1,4-benzoquinone                   bag=    10 hit=True  [0s]
+  Terfenadine            parent_is_the_hazard               bag=   739 hit=True  [7s]
+  Bosentan               parent_is_the_hazard               bag=   684 hit=True  [5s]
+  Tolcapone              parent nitrocatechol (uncoupler)   bag=   293 hit=True  [1s]
+  Perhexiline            parent accumulates (CYP2D6 PM)     bag=   634 hit=True  [5s]
+  Trichloroethylene      S-(1,2-dichlorovinyl)-L-cysteine ( bag=    99 hit=False  [0s]
+  Diethylene glycol      diglycolic acid (DGA)              bag=    96 hit=True  [0s]
+  Parathion              paraoxon (diethyl 4-nitrophenyl ph bag=   132 hit=True  [1s]
+  n-Hexane               2,5-hexanedione                    bag=    68 hit=False  [0s]
+  2-Hexanone (methyl n-butyl ketone) 2,5-hexanedione                    bag=   119 hit=True  [0s]
+  Vinyl chloride         chloroethylene oxide (2-chlorooxir bag=    64 hit=True  [0s]
+  4-Aminobiphenyl        N-hydroxy-4-aminobiphenyl          bag=   128 hit=True  [0s]
+  Dichloromethane        carbon monoxide                    bag=    16 hit=False  [0s]
+  Ethanol                acetaldehyde                       bag=    52 hit=True  [0s]
+  Inorganic arsenic (arsenite) monomethylarsonous acid (MMA(III)) bag=     1 hit=False  [0s]
+  Pulegone (pennyroyal oil) menthofuran                        bag=   368 hit=True  [1s]
+  Flucloxacillin         5'-hydroxymethylflucloxacillin     bag=   779 hit=True  [4s]
+  Codeine                morphine                           bag=   979 hit=True  [5s]
+  Tramadol               O-desmethyltramadol (M1)           bag=   561 hit=True  [3s]
+
+Depth:                2
+Rows in table:        36
+Evaluated:            36
+Parent-driven rows (recall not applicable): 4 -> Terfenadine, Bosentan, Tolcapone, Perhexiline
+Recall denominator:   32
+
+  gloryx_rules (exhaustive, UPPER BOUND on GLORYx):
+    coverage (full InChIKey):     20/32 = 62.5%
+    coverage (skeleton):          23/32 = 71.9%
+    mean candidate-set size:      204
+    rows hitting frontier cap:    0
+    NOT EXPRESSIBLE by any GLORYx rule within this depth:
+      - Cyclophosphamide/acrolein
+      - Felbamate/atropaldehyde (2-phenylp
+      - Methoxyflurane/dichloroacetic acid
+      - Leflunomide/teriflunomide
+      - Benzene/benzene oxide
+      - Trichloroethylene/S-(1,2-dichlorovinyl)-L-
+      - n-Hexane/2,5-hexanedione
+      - Dichloromethane/carbon monoxide
+      - Inorganic arsenic (arsenite)/monomethylarsonous acid 

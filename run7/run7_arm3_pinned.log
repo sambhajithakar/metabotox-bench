@@ -1,0 +1,52 @@
+Sanity gate: paracetamol -> NAPQI ...
+  bag=53 products, NAPQI(URNSECGXFRDEDC-UHFFFAOYSA-N) present=True [8s]
+[1/36] Acetaminophen: hit=True bag=53 [8s]
+[2/36] Valproic acid: hit=True bag=54 [7s]
+[3/36] Ifosfamide: hit=True bag=27 [7s]
+[4/36] Cyclophosphamide: hit=False bag=24 [7s]
+[5/36] Terbinafine: hit=True bag=190 [22s]
+[6/36] Felbamate: hit=False bag=17 [6s]
+[7/36] Halothane: hit=False bag=8 [5s]
+[8/36] Isoniazid: hit=False bag=3 [4s]
+[9/36] Isoniazid: hit=False bag=3 [4s]
+[10/36] Capecitabine: hit=False bag=73 [11s]
+[11/36] Methanol: ERROR BioTransformer produced no output file for 'CO'. exit=0 stderr='ethod)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:601)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:590)\n\tat java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)\n\tat java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351)\n\tat java.base/java.net.Socket.connect(Socket.java:751)\n\tat com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:156)\n\tat com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:63)\n\t... 15 more\n'
+[12/36] Ethylene glycol: hit=False bag=4 [4s]
+[13/36] Ethylene glycol: hit=False bag=4 [3s]
+[14/36] Methoxyflurane: hit=False bag=8 [5s]
+[15/36] Leflunomide: hit=False bag=16 [7s]
+[16/36] Benzene: hit=True bag=4 [5s]
+[17/36] Benzene: hit=False bag=4 [4s]
+[18/36] Benzene: hit=False bag=4 [4s]
+[19/36] Terfenadine: hit=True bag=180 [36s]
+[20/36] Bosentan: hit=True bag=74 [17s]
+[21/36] Tolcapone: hit=True bag=51 [10s]
+[22/36] Perhexiline: hit=True bag=55 [13s]
+[23/36] Trichloroethylene: ERROR BioTransformer produced no output file for 'ClC=C(Cl)Cl'. exit=0 stderr='ethod)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:601)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:590)\n\tat java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)\n\tat java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351)\n\tat java.base/java.net.Socket.connect(Socket.java:751)\n\tat com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:156)\n\tat com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:63)\n\t... 15 more\n'
+[24/36] Diethylene glycol: hit=False bag=11 [4s]
+[25/36] Parathion: hit=True bag=28 [7s]
+[26/36] n-Hexane: hit=False bag=30 [6s]
+[27/36] 2-Hexanone (methyl n-butyl ketone): hit=True bag=47 [7s]
+[28/36] Vinyl chloride: hit=False bag=2 [3s]
+[29/36] 4-Aminobiphenyl: hit=True bag=49 [9s]
+[30/36] Dichloromethane: hit=False bag=3 [3s]
+[31/36] Ethanol: hit=True bag=5 [3s]
+[32/36] Inorganic arsenic (arsenite): ERROR BioTransformer produced no output file for 'O[As](O)O'. exit=1 stderr='tp.auth.proxying.disabledSchemes=\nPicked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock\nException in thread "main" java.lang.IllegalArgumentException: The molcule is not organic. BioTransformer is supposed to make predictions for organic compounds\n\tat biotransformer.utils.ChemStructureExplorer.checkExceptions_queryInput(ChemStructureExplorer.java:1828)\n\tat executable.BiotransformerExecutable3.main(BiotransformerExecutable3.java:811)\n'
+[33/36] Pulegone (pennyroyal oil): hit=False bag=40 [8s]
+[34/36] Flucloxacillin: hit=True bag=99 [15s]
+[35/36] Codeine: hit=True bag=90 [17s]
+[36/36] Tramadol: hit=True bag=110 [15s]
+
+BioTransformer 3.0, -b allHuman, -s 2
+  jar sha256 (expected): c70cad913e9c08b90473a26bbb8bb2acf8c2d683c85f463463ef5a07cdb370c5
+  recall denominator:    33
+  ERRORS (excluded, NOT counted as misses): 3 -> ['Methanol', 'Trichloroethylene', 'Inorganic arsenic (arsenite)']
+  coverage (skeleton):   16/33 = 48.5%
+  misses: ['Cyclophosphamide', 'Felbamate', 'Halothane', 'Isoniazid', 'Isoniazid', 'Capecitabine', 'Ethylene glycol', 'Ethylene glycol', 'Methoxyflurane', 'Leflunomide', 'Benzene', 'Benzene', 'Diethylene glycol', 'n-Hexane', 'Vinyl chloride', 'Dichloromethane', 'Pulegone (pennyroyal oil)']
+
+  The three residues to watch, from the submitted manuscript:
+    methoxyflurane -> dichloroacetic acid
+    leflunomide    -> teriflunomide
+    benzene        -> benzene oxide
+
+  Wrote run7_arm3_biotransformer_s2.csv

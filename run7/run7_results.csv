@@ -1,0 +1,37 @@
+drug_name,toxic_species_name,cohort,measured,not_measured_reason,parent_driven,sygma_hit_full,sygma_hit_skeleton,sygma_bag,sygma_exclusion,gloryx_rules_hit_full,gloryx_rules_hit_skeleton,gloryx_rules_bag,gloryx_rules_exclusion,biotransformer_hit_full,biotransformer_hit_skeleton,biotransformer_bag,biotransformer_exclusion,gloryx_deployed_hit_full,gloryx_deployed_hit_skeleton,gloryx_deployed_bag,gloryx_deployed_exclusion,metabolex_hit_full,metabolex_hit_skeleton,metabolex_bag,metabolex_exclusion
+Acetaminophen,NAPQI (N-acetyl-p-benzoquinone imine),n18,Y,,False,True,True,183,,True,True,147,,True,True,53,,True,True,14,,True,True,28,
+Valproic acid,4-ene-valproic acid,n18,Y,,False,False,False,97,,True,True,160,,True,True,54,,True,True,13,,False,False,12,
+Ifosfamide,chloroacetaldehyde,n18,Y,,False,True,True,184,,True,True,469,,True,True,27,,True,True,34,,False,False,14,
+Cyclophosphamide,acrolein,n18,Y,,False,False,False,140,,False,False,321,,False,False,24,,False,False,26,,False,False,11,
+Terbinafine,"TBF-A (E-6,6-dimethylhept-2-en-4-ynal)",n18,Y,,False,False,False,271,,True,True,414,,True,True,190,,True,True,28,,False,False,25,
+Felbamate,atropaldehyde (2-phenylpropenal),n18,Y,,False,False,False,105,,False,False,151,,False,False,17,,False,False,14,,False,False,7,
+Halothane,trifluoroacetyl chloride,n18,Y,,False,False,False,10,,True,True,28,,False,False,8,,True,True,8,,False,False,11,
+Isoniazid,hydrazine,n18,Y,,False,True,True,58,,True,True,81,,False,False,3,,False,False,9,,False,False,2,
+Isoniazid,acetylhydrazine,n18,Y,,False,True,True,58,,True,True,81,,False,False,3,,False,False,9,,False,False,2,
+Capecitabine,5-fluorouracil (via 5'-DFUR),n18,Y,,False,True,True,240,,True,True,876,,False,False,73,,False,False,44,,True,True,7,
+Methanol,formic acid (via formaldehyde),n18,Y,,False,False,False,3,,True,True,34,,,,,BioTransformer produced no output file for 'CO'. exit=0 stderr='ethod)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:601)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:590)\n\tat java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)\n\tat java.base/java.net.SocksSocketImpl.connect(S,,,,"[[""incomplete_prediction_error"", ""The model couldn't process the molecule.""]]",,,,empty_graph_after_retries
+Ethylene glycol,glycolic acid,n18,Y,,False,True,True,12,,True,True,53,,False,False,4,,True,True,6,,True,True,7,
+Ethylene glycol,oxalic acid,n18,Y,,False,True,True,12,,True,True,53,,False,False,4,,False,False,6,,True,True,7,
+Methoxyflurane,dichloroacetic acid,n18,Y,,False,False,False,13,,False,False,37,,False,False,8,,False,False,7,,False,False,4,
+Leflunomide,teriflunomide,n18,Y,,False,False,False,95,,False,False,124,,False,False,16,,False,False,15,,False,False,9,
+Benzene,benzene oxide,n18,Y,,False,False,False,1,,False,False,10,,True,True,4,,False,False,2,,,,,empty_graph_after_retries
+Benzene,hydroquinone,n18,Y,,False,False,False,1,,True,True,10,,False,False,4,,False,False,2,,,,,empty_graph_after_retries
+Benzene,"1,4-benzoquinone",n18,Y,,False,False,False,1,,True,True,10,,False,False,4,,False,False,2,,,,,empty_graph_after_retries
+Terfenadine,parent_is_the_hazard,n18,Y,,True,True,True,671,,True,True,739,,True,True,180,,True,True,36,,True,True,17,
+Bosentan,parent_is_the_hazard,n18,Y,,True,True,True,1438,,True,True,684,,True,True,74,,True,True,36,,True,True,15,
+Tolcapone,parent nitrocatechol (uncoupler),n18,Y,,True,True,True,338,,True,True,293,,True,True,51,,True,True,20,,True,True,24,
+Perhexiline,parent accumulates (CYP2D6 PM),n18,Y,,True,True,True,246,,True,True,634,,True,True,55,,True,True,32,,True,True,19,
+Trichloroethylene,"S-(1,2-dichlorovinyl)-L-cysteine (DCVC)",new,Y,,False,False,False,1,,False,False,99,,,,,BioTransformer produced no output file for 'ClC=C(Cl)Cl'. exit=0 stderr='ethod)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:601)\n\tat java.base/sun.nio.ch.Net.connect(Net.java:590)\n\tat java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:583)\n\tat java.base/java.net.SocksSocketImpl.,False,False,5,,False,False,3,
+Diethylene glycol,diglycolic acid (DGA),new,Y,,False,True,True,21,,True,True,96,,False,False,11,,False,False,10,,True,True,6,
+Parathion,paraoxon (diethyl 4-nitrophenyl phosphate),new,Y,,False,True,True,116,,True,True,132,,True,True,28,,True,True,15,,False,False,4,
+n-Hexane,"2,5-hexanedione",new,Y,,False,False,False,42,,False,False,68,,False,False,30,,False,False,8,,False,False,13,
+2-Hexanone (methyl n-butyl ketone),"2,5-hexanedione",new,Y,,False,True,True,114,,True,True,119,,True,True,47,,False,False,14,,True,True,12,
+Vinyl chloride,chloroethylene oxide (2-chlorooxirane),new,Y,,False,False,False,1,,True,True,64,,False,False,2,,True,True,4,,True,True,4,
+4-Aminobiphenyl,N-hydroxy-4-aminobiphenyl,new,Y,,False,True,True,199,,True,True,128,,True,True,49,,True,True,12,,True,True,18,
+Dichloromethane,carbon monoxide,new,N,product is a diatomic gas; no reaction rule can emit it,False,False,False,7,,False,False,16,,False,False,3,,False,False,4,,False,False,2,
+Ethanol,acetaldehyde,new,Y,,False,False,False,13,,True,True,52,,True,True,5,,True,True,8,,True,True,5,
+Inorganic arsenic (arsenite),monomethylarsonous acid (MMA(III)),new,N,arsenic methylation; absent from all organic rule vocabularies,False,,,,ZeroDivisionError: float division by zero,False,False,1,,,,,"BioTransformer produced no output file for 'O[As](O)O'. exit=1 stderr='tp.auth.proxying.disabledSchemes=\nPicked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock\nException in thread ""main"" java.lang.IllegalArgumentException: The molcule i",,,,"[[""invalid_elements"", ""Molecule contains invalid elements As""]]",,,,empty_graph_after_retries
+Pulegone (pennyroyal oil),menthofuran,new,Y,,False,False,False,205,,False,True,368,,False,False,40,,False,True,24,,False,False,18,
+Flucloxacillin,5'-hydroxymethylflucloxacillin,new,Y,,False,False,True,607,,False,True,779,,False,True,99,,False,True,40,,True,True,10,
+Codeine,morphine,new,Y,,False,True,True,664,,True,True,979,,True,True,90,,True,True,40,,False,True,25,
+Tramadol,O-desmethyltramadol (M1),new,Y,,False,False,True,563,,False,True,561,,False,True,110,,False,True,32,,True,True,33,

@@ -1,0 +1,37 @@
+drug_name,toxic_species_name,status,toxic_inchikey,parent_is_toxic_species,gloryx_rules_hit_full,gloryx_rules_hit_skeleton,gloryx_rules_bag_size,gloryx_rules_note,seconds
+Acetaminophen,NAPQI (N-acetyl-p-benzoquinone imine),evaluated,URNSECGXFRDEDC-UHFFFAOYSA-N,False,True,True,147,,0.4
+Valproic acid,4-ene-valproic acid,evaluated,UMYDNZXEHYSVFY-UHFFFAOYSA-N,False,True,True,160,,0.4
+Ifosfamide,chloroacetaldehyde,evaluated,QSKPIOLLBIHNAC-UHFFFAOYSA-N,False,True,True,469,,1.2
+Cyclophosphamide,acrolein,evaluated,HGINCPLSRVDWNT-UHFFFAOYSA-N,False,False,False,321,,1.2
+Terbinafine,"TBF-A (E-6,6-dimethylhept-2-en-4-ynal)",evaluated,ITSLKJVPPOREBI-GQCTYLIASA-N,False,True,True,414,,1.8
+Felbamate,atropaldehyde (2-phenylpropenal),evaluated,ZFBRJUBOJXNIQM-UHFFFAOYSA-N,False,False,False,151,,0.4
+Halothane,trifluoroacetyl chloride,evaluated,PNQBEPDZQUOCNY-UHFFFAOYSA-N,False,True,True,28,,0.0
+Isoniazid,hydrazine,evaluated,OAKJQQAXSVQMHS-UHFFFAOYSA-N,False,True,True,81,,0.1
+Isoniazid,acetylhydrazine,evaluated,OFLXLNCGODUUOT-UHFFFAOYSA-N,False,True,True,81,,0.1
+Capecitabine,5-fluorouracil (via 5'-DFUR),evaluated,GHASVSINZRGABV-UHFFFAOYSA-N,False,True,True,876,,3.5
+Methanol,formic acid (via formaldehyde),evaluated,BDAGIHXWWSANSR-UHFFFAOYSA-N,False,True,True,34,,0.0
+Ethylene glycol,glycolic acid,evaluated,AEMRFAOFKBGASW-UHFFFAOYSA-N,False,True,True,53,,0.0
+Ethylene glycol,oxalic acid,evaluated,MUBZPKHOEPUJKR-UHFFFAOYSA-N,False,True,True,53,,0.0
+Methoxyflurane,dichloroacetic acid,evaluated,JXTHNDFMNIQAHM-UHFFFAOYSA-N,False,False,False,37,,0.0
+Leflunomide,teriflunomide,evaluated,UTNUDOFZCWSZMS-YFHOEESVSA-N,False,False,False,124,,0.3
+Benzene,benzene oxide,evaluated,WDFZWSZNOFELJY-UHFFFAOYSA-N,False,False,False,10,,0.0
+Benzene,hydroquinone,evaluated,QIGBRXMKCJKVMJ-UHFFFAOYSA-N,False,True,True,10,,0.0
+Benzene,"1,4-benzoquinone",evaluated,AZQWKYJCGOJGHM-UHFFFAOYSA-N,False,True,True,10,,0.0
+Terfenadine,parent_is_the_hazard,evaluated,GUGOEEXESWIERI-UHFFFAOYSA-N,True,True,True,739,,7.3
+Bosentan,parent_is_the_hazard,evaluated,GJPICJJJRGTNOD-UHFFFAOYSA-N,True,True,True,684,,5.5
+Tolcapone,parent nitrocatechol (uncoupler),evaluated,MIQPIUSUKVNLNT-UHFFFAOYSA-N,True,True,True,293,,0.7
+Perhexiline,parent accumulates (CYP2D6 PM),evaluated,CYXKNKQEMFBLER-UHFFFAOYSA-N,True,True,True,634,,5.0
+Trichloroethylene,"S-(1,2-dichlorovinyl)-L-cysteine (DCVC)",evaluated,PJIHCWJOTSJIPQ-VKHMYHEASA-N,False,False,False,99,,0.1
+Diethylene glycol,diglycolic acid (DGA),evaluated,QEVGZEDELICMKH-UHFFFAOYSA-N,False,True,True,96,,0.1
+Parathion,paraoxon (diethyl 4-nitrophenyl phosphate),evaluated,WYMSBXTXOHUIGT-UHFFFAOYSA-N,False,True,True,132,,0.5
+n-Hexane,"2,5-hexanedione",evaluated,OJVAMHKKJGICOG-UHFFFAOYSA-N,False,False,False,68,,0.1
+2-Hexanone (methyl n-butyl ketone),"2,5-hexanedione",evaluated,OJVAMHKKJGICOG-UHFFFAOYSA-N,False,True,True,119,,0.2
+Vinyl chloride,chloroethylene oxide (2-chlorooxirane),evaluated,WBNCHVFLFSFIGK-UHFFFAOYSA-N,False,True,True,64,,0.1
+4-Aminobiphenyl,N-hydroxy-4-aminobiphenyl,evaluated,MYVLYOJYVMLSFA-UHFFFAOYSA-N,False,True,True,128,,0.3
+Dichloromethane,carbon monoxide,evaluated,UGFAIRIUMAVXCW-UHFFFAOYSA-N,False,False,False,16,,0.0
+Ethanol,acetaldehyde,evaluated,IKHGUXGNUITLKF-UHFFFAOYSA-N,False,True,True,52,,0.1
+Inorganic arsenic (arsenite),monomethylarsonous acid (MMA(III)),evaluated,OXBIRPQQKCQWGV-UHFFFAOYSA-N,False,False,False,1,,0.0
+Pulegone (pennyroyal oil),menthofuran,evaluated,YGWKXXYGDYYFJU-UHFFFAOYSA-N,False,False,True,368,,1.1
+Flucloxacillin,5'-hydroxymethylflucloxacillin,evaluated,ZUBWLMQDPXVIGD-UHFFFAOYSA-N,False,False,True,779,,3.8
+Codeine,morphine,evaluated,BQJCRHHNABKAKU-KBQPJGBKSA-N,False,True,True,979,,4.6
+Tramadol,O-desmethyltramadol (M1),evaluated,UWJUQVWARXYRCG-UHFFFAOYSA-N,False,False,True,561,,2.8

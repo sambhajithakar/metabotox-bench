@@ -115,6 +115,61 @@ cyclophosphamide's textbook proximal metabolite, is absent from the entire exhau
 product space of 3,019 products while acrolein is in it. Right product, wrong pathway.
 `run6_route_fidelity.md` has that analysis.
 
+## The expansion and Run 7: a bigger denominator, and what it did to the results
+
+`expansion_dec2026/` and `run7/` were added on 3 December 2026. The coverage denominator of
+eighteen entries was the weakest quantity in the study, so the reference set was enlarged from
+public sources and every arm re-measured on it. **The inclusion criteria were written down and
+fixed before any searching began** and are in `expansion_dec2026/INCLUSION_CRITERIA.md`
+unaltered; that is what distinguishes an expansion from a search for agreeable entries. The
+strictest criterion requires the organ injury to be documented in humans, and it is the one that
+mattered most: without it the familiar rodent hepatotoxicant canon would have walked in and the
+set would have stopped measuring what it claims to.
+
+Seventeen entries qualified, fourteen with admitted structures, so the set is now 63 entries and
+the coverage denominator 30 rows. Two rows carry structures but are excluded from every measured
+denominator because the product is outside what an organic enumerator represents at all
+(dichloromethane to carbon monoxide, arsenite to MMA(III)); three independent tools then refused
+the arsenite parent unprompted.
+
+**Every arm had to reproduce its published figure on the original eighteen before any new figure
+was read, and all four did** — SyGMa 7/18, GLORYx rule set 13/18, deployed GLORYx 6/17,
+MetabolEx 4/14, each reproducing its own exclusion set exactly. On the expanded denominator:
+SyGMa 12/30 (40.0%), GLORYx rule set 20/30 (66.7%), deployed GLORYx 11/29 (37.9%), MetabolEx
+11/26 (42.3%), BioTransformer 10/28 and still a lower bound rather than a measurement.
+
+One result strengthened and one weakened, and both are reported.
+
+**Stronger.** Deployed GLORYx discards eight species its own rule set proposes and adds none:
+strictly nested, exact p = 0.0078, against six and none at p = 0.031 before, identically on both
+matching keys. Separately, SyGMa is now strictly nested inside the GLORYx rule set (0 vs 8,
+p = 0.0078), which the original set was too small to show.
+
+**Weaker.** The cross-tool nesting does not survive in full. Against MetabolEx the GLORYx rule
+set is one-directional on skeleton keys (8 vs 0, p = 0.0078) but **not** on full InChIKeys
+(8 vs 2, p = 0.1094). The two discordant rows are flucloxacillin and tramadol, where the rule
+set generates the right constitution but not the recorded stereoisomer. So the one-directional
+loss is established **within a tool's own lineage**, and across tools only for which structures
+are written. Both readings belong together; quoting only the skeleton one would be choosing the
+matching rule after seeing the answer.
+
+**One added entry earns its place alone.** 2,5-hexanedione is the established species of both
+n-hexane and 2-hexanone. Four of five arms reach it from 2-hexanone and miss it from n-hexane,
+which proves the species is inside those vocabularies and makes the n-hexane miss a limit of
+*reach within the step budget* rather than of expressiveness. It is the only place here where
+those two failure modes separate by positive control instead of by inference from a depth series.
+
+**Two findings about the measurement itself, both of which make these numbers look worse.**
+First, a patch-level RDKit release changes the rule set's ceiling: under 2026.09.3 it returns
+12/18 rather than 13/18, the lost entry being capecitabine to 5-FU with its candidate set
+falling 876 to 841. Pinning 2026.09.1 restores both exactly, so it is demonstrated rather than
+suspected, and only the arm where RDKit *generates* products is affected. **Everything here is
+measured under RDKit 2026.09.1, and the 72.2% is the higher of the two readings.** The
+`*_rdkit2026093.csv` files are kept so this can be checked rather than taken on trust. Second,
+full-key and skeleton matching are no longer equivalent as they were at n = 18, and for one
+comparison the key decides the verdict; `run7_analysis.py` now runs the whole discordance
+analysis under both keys and prints any pair whose verdict depends on the key.
+
 ## Layout
 
 | Path | What it is |
@@ -143,6 +198,16 @@ product space of 3,019 products while acrolein is in it. Right product, wrong pa
 | `run6/run6_summary.md` | Bioactivation-class analysis, with the post-hoc and BioTransformer caveats stated in it |
 | `run6/run6_route_fidelity.md` | The route-fidelity result: right product, wrong pathway |
 | `run6/run6_bioactivation_classes.py`, `run6_route_trace_*.py` | Its scripts; they recompute no Run 1–5 number |
+| `expansion_dec2026/INCLUSION_CRITERIA.md` | The six criteria, as fixed **before** searching |
+| `expansion_dec2026/EXPANSION_MEMO.md` | What passed, what failed and why, including two errors it caught in our own earlier work |
+| `expansion_dec2026/gold_set_candidates_v0.4.csv` | The candidate table with a per-entry verdict and reason |
+| `expansion_dec2026/build_candidates.py`, `route_a_records.tsv` | Rebuilds the table; structures are re-derived and their InChIKeys asserted, never stored as literals |
+| `run7/run7_summary.md` | Run 7 record, including the result that came out weaker |
+| `run7/run7_analysis.py`, `run7_analysis.txt` | The five-arm analysis and its canonical output; it checks all four reproductions first and exits non-zero on a mismatch |
+| `run7/run7_structures.csv`, `run7_results.csv` | The 36-row input table and the per-row outcome for every arm |
+| `run7/run7_arm5_retry.py` | The targeted retry for lost frames, with the evidence that they were transport failures |
+| `run7/run7_arm5_raw_a_firstpass.json` | The first pass, kept so the eight lost rows can be seen to have been lost |
+| `run7/*_rdkit2026093.csv` | The same arms under the newer toolkit, which is the evidence for the RDKit finding |
 | `figures/make_figures.py` | Regenerates all three figures from the result files |
 
 ## Reproducing
@@ -211,13 +276,17 @@ the DOI the paper cites. It is immutable and is the record of what was submitted
 in version 1 together with `v0.3.1` of the reference set and the 400 dpi TIFF figures.
 
 **https://doi.org/10.5281/zenodo.24741121** is version 4 (2 December 2026, 49 files), which adds
-the Run 3 files. **Runs 4, 5 and 6 are in this repository but are not yet in any deposit**; they
-are intended for the next version.
+the Run 3 files.
 
-One note on reproducibility that applies only to Runs 4 and 5: both numbers depend on services
+**https://doi.org/10.5281/zenodo.24791250** is version 5 (3 December 2026, 81 files), which adds
+Runs 4, 5 and 6. **The expansion and Run 7 are in this repository but are not yet in any
+deposit**; they are intended for the next version, and `run7/run7_summary.md` ends with the file
+list for it.
+
+One note on reproducibility that applies to Runs 4, 5 and 7: those numbers depend on services
 their authors host, and may not be reproducible if those services change or are withdrawn. The
 raw returns are kept here for exactly that reason. Run 6 depends on nothing but the deposited
-rule file and RDKit.
+rule file and RDKit — though as Run 7 found, which patch release of RDKit is not immaterial.
 
 This repository is where corrections land first. Where it and a published version disagree,
 the version DOI is the record of that point in time and this repository is the current state.
