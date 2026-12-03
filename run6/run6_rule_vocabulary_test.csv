@@ -1,0 +1,11 @@
+label,depth,bag,hit_full,hit_skeleton,capped,missing_step
+cyclophosphamide -> acrolein,1,26,False,False,False,spontaneous beta-elimination (retro-Michael) releasing acrolein
+cyclophosphamide -> acrolein,2,250,True,True,False,spontaneous beta-elimination (retro-Michael) releasing acrolein
+felbamate -> atropaldehyde,1,21,False,False,False,"spontaneous elimination of carbamic acid to the alpha,beta-unsaturated aldehyde"
+felbamate -> atropaldehyde,2,183,True,True,False,"spontaneous elimination of carbamic acid to the alpha,beta-unsaturated aldehyde"
+methoxyflurane -> dichloroacetic acid,1,9,False,False,False,"non-enzymatic loss of both fluorines to the acyl fluoride, then hydrolysis"
+methoxyflurane -> dichloroacetic acid,2,53,False,False,False,"non-enzymatic loss of both fluorines to the acyl fluoride, then hydrolysis"
+leflunomide -> teriflunomide,1,12,False,False,False,isoxazole N-O ring scission
+leflunomide -> teriflunomide,2,124,False,False,False,isoxazole N-O ring scission
+benzene -> benzene oxide (T5 control),1,2,False,False,False,arene epoxidation emitting the oxide rather than the net phenol
+benzene -> benzene oxide (T5 control),2,10,False,False,False,arene epoxidation emitting the oxide rather than the net phenol

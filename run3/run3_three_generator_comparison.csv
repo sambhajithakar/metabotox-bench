@@ -1,0 +1,19 @@
+drug_name,toxic_species_name,sygma,gloryx_rules_d2,biotransformer_s2,bt_bag_size
+Acetaminophen,NAPQI (N-acetyl-p-benzoquinone imine),True,True,True,53
+Valproic acid,4-ene-valproic acid,False,True,True,54
+Ifosfamide,chloroacetaldehyde,True,True,True,27
+Cyclophosphamide,acrolein,False,False,False,24
+Terbinafine,"TBF-A (E-6,6-dimethylhept-2-en-4-ynal)",False,True,True,190
+Felbamate,atropaldehyde (2-phenylpropenal),False,False,False,17
+Halothane,trifluoroacetyl chloride,False,True,False,8
+Isoniazid,hydrazine,True,True,False,3
+Isoniazid,acetylhydrazine,True,True,False,3
+Capecitabine,5-fluorouracil (via 5'-DFUR),True,True,False,73
+Methanol,formic acid (via formaldehyde),False,True,error,
+Ethylene glycol,glycolic acid,True,True,False,4
+Ethylene glycol,oxalic acid,True,True,False,4
+Methoxyflurane,dichloroacetic acid,False,False,False,8
+Leflunomide,teriflunomide,False,False,False,16
+Benzene,benzene oxide,False,False,True,4
+Benzene,hydroquinone,False,True,False,4
+Benzene,"1,4-benzoquinone",False,True,False,4

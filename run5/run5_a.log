@@ -1,0 +1,22 @@
+L1 [10] Methanol             uid=930 nodes=0 att=6 err=empty_graph_after_retries
+L1 [15] Benzene              uid=931 nodes=0 att=6 err=empty_graph_after_retries
+L1 [16] Benzene              uid=932 nodes=0 att=6 err=empty_graph_after_retries
+L1 [17] Benzene              uid=933 nodes=0 att=6 err=empty_graph_after_retries
+L2 [10] Methanol             uid=934 nodes=0 att=6 err=empty_graph_after_retries
+L2 [15] Benzene              uid=935 nodes=0 att=6 err=empty_graph_after_retries
+L2 [16] Benzene              uid=936 nodes=0 att=6 err=empty_graph_after_retries
+L2 [17] Benzene              uid=937 nodes=0 att=6 err=empty_graph_after_retries
+L3 [ 9] Capecitabine         uid=938 nodes=7 att=1 err=-
+L3 [10] Methanol             uid=939 nodes=0 att=6 err=empty_graph_after_retries
+L3 [11] Ethylene glycol      uid=940 nodes=8 att=2 err=-
+L3 [12] Ethylene glycol      uid=941 nodes=8 att=1 err=-
+L3 [13] Methoxyflurane       uid=942 nodes=4 att=2 err=-
+L3 [14] Leflunomide          uid=943 nodes=8 att=1 err=-
+L3 [15] Benzene              uid=944 nodes=0 att=6 err=empty_graph_after_retries
+L3 [16] Benzene              uid=945 nodes=0 att=6 err=empty_graph_after_retries
+L3 [17] Benzene              uid=946 nodes=0 att=6 err=empty_graph_after_retries
+L3 [18] Terfenadine          uid=947 nodes=16 att=2 err=-
+L3 [19] Bosentan             uid=948 nodes=14 att=3 err=-
+L3 [20] Tolcapone            uid=949 nodes=27 att=1 err=-
+L3 [21] Perhexiline          uid=950 nodes=20 att=2 err=-
+DONE a

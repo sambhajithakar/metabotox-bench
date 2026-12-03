@@ -1,0 +1,8 @@
+repro job c744f2bb-7ff6-46c2-af8a-f65cd0e90fcf
+status completed 22 / 22
+repro records: 343
+IDENTICAL bags: True
+
+methanol-alone job status: completed
+methanol records: 1
+  problems: [['incomplete_prediction_error', "The model couldn't process the molecule."]] | metabolite: None

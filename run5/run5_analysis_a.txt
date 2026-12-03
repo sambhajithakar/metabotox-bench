@@ -1,0 +1,25 @@
+=== SANITY GATES ===
+ paracetamol -> NAPQI at L1: PASS
+ paracetamol -> NAPQI at L2: PASS
+ paracetamol -> NAPQI at L3: PASS
+ parent-driven controls at L1: 4 / 4
+ parent-driven controls at L2: 4 / 4
+ parent-driven controls at L3: 4 / 4
+
+=== TOOL ERRORS (not misses) ===
+ L1: 4 Methanol -> formic acid (via formaldehyde) (empty_graph_after_retries); Benzene -> benzene oxide (empty_graph_after_retries); Benzene -> hydroquinone (empty_graph_after_retries); Benzene -> 1,4-benzoquinone (empty_graph_
+ L2: 4 Methanol -> formic acid (via formaldehyde) (empty_graph_after_retries); Benzene -> benzene oxide (empty_graph_after_retries); Benzene -> hydroquinone (empty_graph_after_retries); Benzene -> 1,4-benzoquinone (empty_graph_
+ L3: 4 Methanol -> formic acid (via formaldehyde) (empty_graph_after_retries); Benzene -> benzene oxide (empty_graph_after_retries); Benzene -> hydroquinone (empty_graph_after_retries); Benzene -> 1,4-benzoquinone (empty_graph_
+
+=== COVERAGE (toxic species, excluding tool errors) ===
+ MetabolEx L1: 2/14 = 14.3%  (skeleton 2)  mean candidate set 6.0
+ MetabolEx L2: 4/14 = 28.6%  (skeleton 4)  mean candidate set 10.4
+ MetabolEx L3: 4/14 = 28.6%  (skeleton 4)  mean candidate set 11.4
+
+=== vs GLORYx, on the species MetabolEx could evaluate ===
+ n=14  MetabolEx L1 2  | GLORYx deployed 6  | GLORYx rules d2 10
+   vs rules: discordant 8 rules-only / 0 MetabolEx-only, exact p=0.00781
+ n=14  MetabolEx L2 4  | GLORYx deployed 6  | GLORYx rules d2 10
+   vs rules: discordant 6 rules-only / 0 MetabolEx-only, exact p=0.03125
+ n=14  MetabolEx L3 4  | GLORYx deployed 6  | GLORYx rules d2 10
+   vs rules: discordant 6 rules-only / 0 MetabolEx-only, exact p=0.03125

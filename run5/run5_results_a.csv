@@ -1,0 +1,23 @@
+drug_name,toxic_species_name,parent_is_toxic_species,toxic_inchikey,L1_status,L1_hit_full,L1_hit_skeleton,L1_bag_size,L1_error,L2_status,L2_hit_full,L2_hit_skeleton,L2_bag_size,L2_error,L3_status,L3_hit_full,L3_hit_skeleton,L3_bag_size,L3_error,gloryx_rules_d2_hit_full,gloryx_deployed_hit_full
+Acetaminophen,NAPQI (N-acetyl-p-benzoquinone imine),False,URNSECGXFRDEDC-UHFFFAOYSA-N,evaluated,True,True,8,,evaluated,True,True,28,,evaluated,True,True,32,,True,True
+Valproic acid,4-ene-valproic acid,False,UMYDNZXEHYSVFY-UHFFFAOYSA-N,evaluated,False,False,5,,evaluated,False,False,12,,evaluated,False,False,12,,True,True
+Ifosfamide,chloroacetaldehyde,False,QSKPIOLLBIHNAC-UHFFFAOYSA-N,evaluated,False,False,10,,evaluated,False,False,14,,evaluated,False,False,14,,True,True
+Cyclophosphamide,acrolein,False,HGINCPLSRVDWNT-UHFFFAOYSA-N,evaluated,False,False,7,,evaluated,False,False,11,,evaluated,False,False,13,,False,False
+Terbinafine,"TBF-A (E-6,6-dimethylhept-2-en-4-ynal)",False,ITSLKJVPPOREBI-GQCTYLIASA-N,evaluated,False,False,13,,evaluated,False,False,25,,evaluated,False,False,27,,True,True
+Felbamate,atropaldehyde (2-phenylpropenal),False,ZFBRJUBOJXNIQM-UHFFFAOYSA-N,evaluated,False,False,4,,evaluated,False,False,7,,evaluated,False,False,8,,False,False
+Halothane,trifluoroacetyl chloride,False,PNQBEPDZQUOCNY-UHFFFAOYSA-N,evaluated,False,False,10,,evaluated,False,False,11,,evaluated,False,False,12,,True,True
+Isoniazid,hydrazine,False,OAKJQQAXSVQMHS-UHFFFAOYSA-N,evaluated,False,False,2,,evaluated,False,False,2,,evaluated,False,False,2,,True,False
+Isoniazid,acetylhydrazine,False,OFLXLNCGODUUOT-UHFFFAOYSA-N,evaluated,False,False,2,,evaluated,False,False,2,,evaluated,False,False,2,,True,False
+Capecitabine,5-fluorouracil (via 5'-DFUR),False,GHASVSINZRGABV-UHFFFAOYSA-N,evaluated,False,False,6,,evaluated,True,True,7,,evaluated,True,True,8,,True,False
+Methanol,formic acid (via formaldehyde),False,BDAGIHXWWSANSR-UHFFFAOYSA-N,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,True,
+Ethylene glycol,glycolic acid,False,AEMRFAOFKBGASW-UHFFFAOYSA-N,evaluated,True,True,5,,evaluated,True,True,7,,evaluated,True,True,8,,True,True
+Ethylene glycol,oxalic acid,False,MUBZPKHOEPUJKR-UHFFFAOYSA-N,evaluated,False,False,5,,evaluated,True,True,7,,evaluated,True,True,8,,True,False
+Methoxyflurane,dichloroacetic acid,False,JXTHNDFMNIQAHM-UHFFFAOYSA-N,evaluated,False,False,3,,evaluated,False,False,4,,evaluated,False,False,4,,False,False
+Leflunomide,teriflunomide,False,UTNUDOFZCWSZMS-YFHOEESVSA-N,evaluated,False,False,4,,evaluated,False,False,9,,evaluated,False,False,9,,False,False
+Benzene,benzene oxide,False,WDFZWSZNOFELJY-UHFFFAOYSA-N,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,False,False
+Benzene,hydroquinone,False,QIGBRXMKCJKVMJ-UHFFFAOYSA-N,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,True,False
+Benzene,"1,4-benzoquinone",False,AZQWKYJCGOJGHM-UHFFFAOYSA-N,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,tool_error,,,0,empty_graph_after_retries,True,False
+Terfenadine,parent_is_the_hazard,True,GUGOEEXESWIERI-UHFFFAOYSA-N,evaluated,True,True,11,,evaluated,True,True,17,,evaluated,True,True,17,,True,True
+Bosentan,parent_is_the_hazard,True,GJPICJJJRGTNOD-UHFFFAOYSA-N,evaluated,True,True,8,,evaluated,True,True,15,,evaluated,True,True,15,,True,True
+Tolcapone,parent nitrocatechol (uncoupler),True,MIQPIUSUKVNLNT-UHFFFAOYSA-N,evaluated,True,True,14,,evaluated,True,True,24,,evaluated,True,True,28,,True,True
+Perhexiline,parent accumulates (CYP2D6 PM),True,CYXKNKQEMFBLER-UHFFFAOYSA-N,evaluated,True,True,9,,evaluated,True,True,19,,evaluated,True,True,21,,True,True

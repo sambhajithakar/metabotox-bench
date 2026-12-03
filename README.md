@@ -60,9 +60,60 @@ intermediates are disproportionately the species that do the damage.
    is the **expressive ceiling of the published rule set**: all 260 rules applied
    exhaustively, no site filtering, no scoring. Since FAME 3 can only select among rule
    products, this is a generous **upper bound** on the tool, not a measurement of it.
+   **This limitation is lifted in `run4/`**, which measures the complete deployed tool on the
+   authors' public server; the rule-set ceiling and the deployed figure are reported separately
+   and are never mixed.
 2. **The two generators are not independent.** 178 of GLORYx's 260 rules derive from SyGMa,
    so the three shared failures are weaker evidence than agreement between unrelated tools
    would be.
+
+## Runs 3–6: three more generators and one derived analysis
+
+Runs 1 and 2 measured SyGMa (7/18 = 38.9%) and the expressive ceiling of the GLORYx rule set
+(13/18 = 72.2%). Runs 3–6 were added between November and December 2026. Each has its own
+summary file, which states what it does and does not support; read that before quoting any
+number from it.
+
+**`run3/` — BioTransformer 3.0.** The tool itself rather than a rule-set ceiling, and the only
+non-rule-based arm. It recovers **benzene oxide**, which neither rule set reaches at any depth.
+**Its coverage figure is not usable:** the distributed jar expects a local MySQL database that
+is not shipped with it, and without that database some molecules return truncated or empty
+output. A hit is therefore sound evidence and a miss is not, so no aggregate recall for
+BioTransformer is quoted anywhere. `run3_benzene_oxide_verification.md` records the
+verification of the one quotable result.
+
+**`run4/` — GLORYx as deployed.** The complete tool, run on the authors' public NERDD server
+(University of Vienna) rather than on its rules. As deployed it reaches **6/17 = 35.3%** of
+the toxic species at a mean candidate set of 14.1, against **70.6%** for its own rule set on
+the same 17 entries. The six species the rules reach but the tool does not are strictly nested
+— none goes the other way — exact p = 0.031. Methanol errored on the service and is excluded,
+so n = 17. This separates the *realization* term, the gap between what the rules can express
+and what the deployed filter returns; it is not comparable to the tool's published 77% and is
+never set beside it.
+
+**`run5/` — MetabolEx.** An independent machine-learning tool from a different group, measured
+on its developers' public service. **28.6%** at level 2, where it saturates, against 42.9% for
+deployed GLORYx and 71.4% for the rule set on the same 14 evaluable entries; again 6 rules-only
+species and 0 tool-only, strictly nested, p = 0.031. So the pattern holds across two unrelated
+deployed tools. The two tools are not interchangeable with each other (2 vs 4 discordant,
+p = 0.69, non-nested). Methanol and benzene are excluded as zero-node graphs the service never
+processed, so n = 14. `mxclient.py` holds the retry cycle that distinguishes a lost result
+frame from a genuinely empty answer — without it this run would have reported a false 0%.
+
+**`run6/` — bioactivation classes and route fidelity.** A derived analysis that recomputes no
+earlier number. It asks whether the misses are concentrated, and finds that the variable which
+concentrates them is not an electrophile class but whether the reaction-rule vocabulary can
+write the species at all. Under a six-class taxonomy the 18 species split 13 within the
+vocabulary and 5 outside it, with 13/13 reached versus 1/5 (GLORYx rule set 13/13 vs 0/5,
+Fisher p = 0.00012; drug level 9/9 vs 0/4, p = 0.0014). **Two caveats belong with that result
+and not in a footnote: the taxonomy was written after the hit/miss matrix was seen, so it is
+post hoc; and for BioTransformer the association does not hold at all (p = 1.0).** The stronger
+part of the run is mechanistic rather than statistical, and uses no hit/miss data: re-running
+enumeration from the literature-established proximal metabolite shows that acrolein *is*
+reachable at depth 3, but only by routes that are not the documented pathway — aldophosphamide,
+cyclophosphamide's textbook proximal metabolite, is absent from the entire exhaustive depth-3
+product space of 3,019 products while acrolein is in it. Right product, wrong pathway.
+`run6_route_fidelity.md` has that analysis.
 
 ## Layout
 
@@ -81,6 +132,17 @@ intermediates are disproportionately the species that do the damage.
 | `run2/run2_residual_d4.csv`, `_d5.csv` | Depth-4 and depth-5 test on the three residual failures |
 | `run2/*.log` | Console logs, including every self-check and cap report |
 | `run2/run2_summary.md` | Full run record: what was and was not run, both harness traps |
+| `run3/run3_summary.md` | BioTransformer 3.0 run record, with the MySQL caveat that makes its coverage figure unusable |
+| `run3/run3_biotransformer_recall.py`, `run3_verify_benzene_oxide.py` | Its harness and the benzene oxide verification |
+| `run4/run4_summary.md` | GLORYx as deployed on the NERDD server: what was run, the reproduction check, every exclusion |
+| `run4/submit.py`, `poll.py`, `run4_full.py`, `repro.py` | The service harness and the reproduction run |
+| `run4/run4_raw_results.json`, `run4_repro_results.json` | The server's raw returns, kept so the measurement survives the service |
+| `run5/run5_summary.md` | MetabolEx run record |
+| `run5/mxclient.py` | Its client, including the retry cycle that separates a lost frame from an empty answer |
+| `run5/run5_raw_a.json`, `run5_raw_b.json`, `run5_empty_a.json` | Raw returns, including the rows excluded from n = 14 |
+| `run6/run6_summary.md` | Bioactivation-class analysis, with the post-hoc and BioTransformer caveats stated in it |
+| `run6/run6_route_fidelity.md` | The route-fidelity result: right product, wrong pathway |
+| `run6/run6_bioactivation_classes.py`, `run6_route_trace_*.py` | Its scripts; they recompute no Run 1–5 number |
 | `figures/make_figures.py` | Regenerates all three figures from the result files |
 
 ## Reproducing
@@ -97,6 +159,14 @@ python figures/make_figures.py
 `figures/make_figures.py` reads every number from the result files rather than having them
 typed in, and asserts that all four parent-driven control rows are recovered in every file it
 reads, so a harness regression cannot be plotted silently.
+
+The Run 3–6 scripts are deposited **as they were run**, which means several of them carry
+absolute paths into the authors' working directory (`/mnt/project-files/adme/...`) for the gold
+set and the Run 2 result files. Those paths are left alone deliberately: the scripts are the
+record of what produced the numbers, and silently rewriting them would break that. To re-run
+one, point the `GOLD`, `RUN2`, `RUN4` and `ADME` constants at the equivalent files in this
+repository. Runs 4 and 5 additionally need network access to their respective public services,
+which the authors host and this repository does not control.
 
 ## Two traps worth knowing about if you build on this
 
@@ -137,9 +207,17 @@ newest version and is the right link for general reuse.
 **https://doi.org/10.5281/zenodo.23402205** is version 1 (17 October 2026, 37 files). This is
 the DOI the paper cites. It is immutable and is the record of what was submitted.
 
-**https://doi.org/10.5281/zenodo.23700417** is version 3 (27 October 2026, 42 files), the
-complete deposit: everything in version 1 together with `v0.3.1` of the reference set and the
-400 dpi TIFF figures. It mirrors this repository.
+**https://doi.org/10.5281/zenodo.23700417** is version 3 (27 October 2026, 42 files): everything
+in version 1 together with `v0.3.1` of the reference set and the 400 dpi TIFF figures.
+
+**https://doi.org/10.5281/zenodo.24741121** is version 4 (2 December 2026, 49 files), which adds
+the Run 3 files. **Runs 4, 5 and 6 are in this repository but are not yet in any deposit**; they
+are intended for the next version.
+
+One note on reproducibility that applies only to Runs 4 and 5: both numbers depend on services
+their authors host, and may not be reproducible if those services change or are withdrawn. The
+raw returns are kept here for exactly that reason. Run 6 depends on nothing but the deposited
+rule file and RDKit.
 
 This repository is where corrections land first. Where it and a published version disagree,
 the version DOI is the record of that point in time and this repository is the current state.

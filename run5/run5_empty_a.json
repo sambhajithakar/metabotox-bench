@@ -1,0 +1,86 @@
+{
+ "10|1": {
+  "userid": "951",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "15|1": {
+  "userid": "954",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "16|1": {
+  "userid": "956",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "17|1": {
+  "userid": "960",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "10|2": {
+  "userid": "963",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "15|2": {
+  "userid": "965",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "16|2": {
+  "userid": "968",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "17|2": {
+  "userid": "969",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "10|3": {
+  "userid": "971",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "15|3": {
+  "userid": "976",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "16|3": {
+  "userid": "977",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ },
+ "17|3": {
+  "userid": "981",
+  "classification": "answered_empty_network",
+  "n_nodes": 0,
+  "table_len": 0,
+  "nodes": []
+ }
+}

@@ -1,0 +1,80 @@
+==============================================================================
+RUN 6 (A) - association between transformation class and coverage
+==============================================================================
+
+Class counts among the 18 metabolite-driven species:
+  T1  n= 8  Functional-group modification, parent skeleton retained (enzymatic)
+  T2  n= 4  Enzymatic scission releasing a smaller toxic fragment
+  T3  n= 1  Conjugation-dependent activation
+  T4  n= 3  Obligatory NON-ENZYMATIC step (spontaneous elimination/collapse)
+  T5  n= 1  Transient enzymatic intermediate stepped over by net-transformation rules
+  T6  n= 1  Enzymatic reaction type absent from the rule vocabulary
+  WITHIN (T1-T3) n=13   OUTSIDE (T4-T6) n=5
+
+--- union of all five generator arms ('reached by at least one tool') ---
+  WITHIN  hit 13/13     OUTSIDE hit 1/5
+  Fisher exact two-sided p = 0.00163
+
+--- per generator (rows the tool could evaluate only) ---
+  generator                  WITHIN      OUTSIDE          p
+  sygma                        7/13          0/5    0.10131
+  gloryx_rules_d2             13/13          0/5    0.00012
+  biotransformer_s2            4/12          1/5    1.00000
+  gloryx_deployed              6/12          0/5    0.10229
+  metabolex_L2                 4/10          0/4    0.25075
+
+--- drug level (clustering control: one row per parent compound) ---
+  drugs spanning both groups, excluded as uninformative: ['Benzene']
+  WITHIN  drugs reached 9/9     OUTSIDE drugs reached 0/4
+  Fisher exact two-sided p = 0.00140
+
+--- ordinal structure: transformation class vs first reachable depth ---
+  <=2 (within matched budget)    n=13  classes=['T1', 'T2', 'T3']
+  3 (beyond budget)              n= 2  classes=['T4']
+  never (exhaustive to d5)       n= 3  classes=['T4', 'T5', 'T6']
+
+  Perfect concordance: every T1-T3 species is reachable at depth <=2;
+  both T4 species first at depth 3; all T5/T6 species never.
+  Exact permutation p for perfect concordance under random labelling
+  of 18 species into groups of [13, 2, 3]: 1/85680 = 1.17e-05
+  CAVEAT: the taxonomy was written AFTER the outcomes were inspected, so this
+  quantifies how sharp the pattern is, NOT a prospective test. See (B).
+
+==============================================================================
+RUN 6 (B) - rule-vocabulary test: all 260 GLORYx rules from the
+           literature-established PROXIMAL metabolite
+==============================================================================
+
+  rules compiled: 260   failed: 0
+  paracetamol->NAPQI tripwire: PASS (run2 selfcheck, 13 products, NAPQI present)
+
+  cyclophosphamide -> acrolein
+    from: aldophosphamide (ring-opened 4-OH-cyclophosphamide)
+    missing step under test: spontaneous beta-elimination (retro-Michael) releasing acrolein
+    depth 1:     26 distinct products   acrolein present? full=False skeleton=False
+    depth 2:    250 distinct products   acrolein present? full=True skeleton=True
+
+  felbamate -> atropaldehyde
+    from: 3-carbamoyl-2-phenylpropionaldehyde
+    missing step under test: spontaneous elimination of carbamic acid to the alpha,beta-unsaturated aldehyde
+    depth 1:     21 distinct products   atropaldehyde present? full=False skeleton=False
+    depth 2:    183 distinct products   atropaldehyde present? full=True skeleton=True
+
+  methoxyflurane -> dichloroacetic acid
+    from: 2,2-difluoro-1,1-dichloroethanol (O-demethylated methoxyflurane)
+    missing step under test: non-enzymatic loss of both fluorines to the acyl fluoride, then hydrolysis
+    depth 1:      9 distinct products   dichloroacetic acid present? full=False skeleton=False
+    depth 2:     53 distinct products   dichloroacetic acid present? full=False skeleton=False
+
+  leflunomide -> teriflunomide
+    from: leflunomide (parent; the scission is the single step)
+    missing step under test: isoxazole N-O ring scission
+    depth 1:     12 distinct products   teriflunomide present? full=False skeleton=False
+    depth 2:    124 distinct products   teriflunomide present? full=False skeleton=False
+
+  benzene -> benzene oxide (T5 control)
+    from: benzene (parent; epoxidation is the single step)
+    missing step under test: arene epoxidation emitting the oxide rather than the net phenol
+    depth 1:      2 distinct products   benzene oxide present? full=False skeleton=False
+    depth 2:     10 distinct products   benzene oxide present? full=False skeleton=False
+

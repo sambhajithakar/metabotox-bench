@@ -1,0 +1,23 @@
+L2 [ 0] Acetaminophen        uid=952 nodes=28 att=1 err=-
+L2 [ 1] Valproic acid        uid=953 nodes=12 att=3 err=-
+L2 [ 2] Ifosfamide           uid=955 nodes=13 att=4 err=-
+L2 [ 3] Cyclophosphamide     uid=957 nodes=10 att=1 err=-
+L2 [ 4] Terbinafine          uid=958 nodes=24 att=1 err=-
+L2 [ 5] Felbamate            uid=959 nodes=6 att=2 err=-
+L2 [ 6] Halothane            uid=961 nodes=11 att=2 err=-
+L2 [ 7] Isoniazid            uid=962 nodes=2 att=3 err=-
+L2 [ 8] Isoniazid            uid=964 nodes=2 att=1 err=-
+L2 [ 9] Capecitabine         uid=966 nodes=6 att=2 err=-
+L2 [10] Methanol             uid=967 nodes=0 att=6 err=empty_graph_after_retries
+L2 [11] Ethylene glycol      uid=970 nodes=7 att=3 err=-
+L2 [12] Ethylene glycol      uid=972 nodes=7 att=1 err=-
+L2 [13] Methoxyflurane       uid=973 nodes=4 att=2 err=-
+L2 [14] Leflunomide          uid=974 nodes=8 att=2 err=-
+L2 [15] Benzene              uid=975 nodes=0 att=6 err=empty_graph_after_retries
+L2 [16] Benzene              uid=979 nodes=0 att=6 err=empty_graph_after_retries
+L2 [17] Benzene              uid=980 nodes=0 att=6 err=empty_graph_after_retries
+L2 [18] Terfenadine          uid=982 nodes=16 att=2 err=-
+L2 [19] Bosentan             uid=983 nodes=14 att=1 err=-
+L2 [20] Tolcapone            uid=984 nodes=23 att=1 err=-
+L2 [21] Perhexiline          uid=985 nodes=18 att=1 err=-
+DONE b
