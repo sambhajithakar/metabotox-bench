@@ -1,0 +1,2 @@
+parent,species,smiles,inchikey,why_it_is_wrong,pmid
+Diethylene glycol,2-hydroxyethoxyacetic acid (2-HEAA),O=C(O)COCCO,VDNMIIDPBBCMTM-UHFFFAOYSA-N,Tested head-to-head against diglycolic acid in human proximal tubule cells and produced NO cell death; DGA is the nephrotoxic metabolite.,21856646

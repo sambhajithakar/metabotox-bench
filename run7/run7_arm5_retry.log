@@ -1,0 +1,13 @@
+8 rows to retry (class no_frame_received)
+L2 [ 9] Capecitabine                       uid=1025 nodes=6 att=2 class=answered_with_network proven_parent=False OK
+L2 [12] Ethylene glycol                    uid=1026 nodes=7 att=1 class=answered_with_network proven_parent=True OK
+L2 [13] Methoxyflurane                     uid=1027 nodes=4 att=1 class=answered_with_network proven_parent=False OK
+L2 [14] Leflunomide                        uid=1028 nodes=8 att=3 class=answered_with_network proven_parent=False OK
+L2 [19] Bosentan                           uid=1029 nodes=14 att=5 class=answered_with_network proven_parent=False OK
+L2 [20] Tolcapone                          uid=1030 nodes=23 att=2 class=answered_with_network proven_parent=False OK
+L2 [21] Perhexiline                        uid=1031 nodes=18 att=3 class=answered_with_network proven_parent=False OK
+L2 [23] Diethylene glycol                  uid=1032 nodes=6 att=3 class=answered_with_network proven_parent=False OK
+
+store now 31/36 rows with a graph
+still failing: {'no_frame_received': 0, 'answered_empty_network': 5}
+DONE retry
